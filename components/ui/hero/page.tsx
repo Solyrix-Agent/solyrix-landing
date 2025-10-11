@@ -150,7 +150,7 @@ export default function Hero() {
 
             {/* FOOTER */}
             <div className="bg-gray-50 px-4 py-2 border-t border-gray-200 flex flex-col sm:flex-row justify-between items-center gap-2">
-              <div className="text-xs text-gray-500 text-center sm:text-left">Powered by GreyLabs AI</div>
+              <div className="text-xs text-gray-500 text-center sm:text-left">Powered by Solyrix Studios</div>
               <div className="text-xs text-[#037ffc] cursor-pointer hover:underline text-center sm:text-right">
                 View full analytics
               </div>
