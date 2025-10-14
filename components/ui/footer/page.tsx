@@ -17,7 +17,7 @@ export default function Footer() {
                                 <li className="mb-4 flex items-start gap-2">
                                     <Mail className="w-5 h-5 mt-0.5 flex-shrink-0" />
                                     <a href="mailto:contact@solyrix.com" className="hover:text-blue-600 hover:underline">
-                                        service@solyrix.in
+                                        info@solyrix.in
                                     </a>
                                 </li>
                                 <li className="flex items-start gap-2">
@@ -30,10 +30,10 @@ export default function Footer() {
                             <h2 className="mb-6 text-sm font-semibold text-blue-900 uppercase">Legal</h2>
                             <ul className="text-blue-700 font-medium">
                                 <li className="mb-4">
-                                    <a href="#" className="hover:text-blue-600 hover:underline">Privacy Policy</a>
+                                    <a href="/privacy" className="hover:text-blue-600 hover:underline">Privacy Policy</a>
                                 </li>
                                 <li>
-                                    <a href="#" className="hover:text-blue-600 hover:underline">Terms &amp; Conditions</a>
+                                    <a href="/terms" className="hover:text-blue-600 hover:underline">Terms &amp; Conditions</a>
                                 </li>
                             </ul>
                         </div>
