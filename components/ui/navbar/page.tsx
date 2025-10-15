@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function Navbar() {
     return (
         <nav className="bg-blue-50 sticky w-full z-20 top-0 start-0 border-b border-blue-200">
@@ -13,13 +15,10 @@ export default function Navbar() {
                 <div className="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
                     <ul className="flex flex-col p-4 md:p-0 mt-4 font-medium border border-blue-100 rounded-lg bg-blue-100 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-blue-50">
                         <li>
-                            <a href="#" className="block py-2 px-3 text-white bg-blue-500 rounded-sm md:bg-transparent md:text-blue-600 md:p-0" aria-current="page">Home</a>
+                            <Link href="/" className="block py-2 px-3 text-white bg-blue-500 rounded-sm md:bg-transparent md:text-blue-600 md:p-0" aria-current="page">Home</Link>
                         </li>
                         <li>
-                            <a href="/privacy" className="block py-2 px-3 text-blue-800 rounded-sm hover:bg-blue-200 md:hover:bg-transparent md:hover:text-blue-600 md:p-0">Product</a>
-                        </li>
-                        <li>
-                            <a href="#" className="block py-2 px-3 text-blue-800 rounded-sm hover:bg-blue-200 md:hover:bg-transparent md:hover:text-blue-600 md:p-0">Contact Us</a>
+                            <Link href="/contact" className="block py-2 px-3 text-blue-800 rounded-sm hover:bg-blue-200 md:hover:bg-transparent md:hover:text-blue-600 md:p-0">Contact Us</Link>
                         </li>
                     </ul>
                 </div>
