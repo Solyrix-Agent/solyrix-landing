@@ -20,7 +20,7 @@ export default function Hero() {
               Request Demo
             </a>
             <a
-              href="#"
+              href="/contact"
               className="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-blue-900 border border-blue-200 rounded-lg hover:bg-blue-100 focus:ring-4 focus:outline-none focus:ring-blue-200"
             >
               Speak to Sales
