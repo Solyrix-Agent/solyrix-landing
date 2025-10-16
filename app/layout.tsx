@@ -9,8 +9,8 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Solyrix Studios",
-  description: "Solyrix Studios - AI-Powered SaaS Solutions for Modern Businesses",
+  title: "Solyrix",
+  description: "Solyrix - AI-Powered SaaS Solutions for Modern Businesses",
 };
 
 export default function RootLayout({

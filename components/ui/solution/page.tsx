@@ -122,13 +122,6 @@ export default function Solution() {
                         </div>
                     </div>
                 </div>
-                <div className="text-center mt-12" style={{ opacity: 1, transform: 'none' }}>
-                    <a href="/contact">
-                        <button className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 px-4 py-2 bg-primary hover:bg-primary/90 text-white">
-                            Explore All Solutions
-                        </button>
-                    </a>
-                </div>
             </div>
         </section>
     )

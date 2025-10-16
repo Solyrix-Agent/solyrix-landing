@@ -12,10 +12,10 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Introduction</h2>
                             <p className="text-gray-600 mb-4">
-                                These Terms and Conditions (“Terms”) govern your use of the software application (“Application”) developed by Solyrix Studios (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix Studios. By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, you must not use the Application.
+                                These Terms and Conditions (“Terms”) govern your use of the software application (“Application”) developed by Solyrix (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix. By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, you must not use the Application.
                             </p>
                             <p className="text-gray-600">
-                                These Terms form a legally binding agreement between you and Solyrix Studios. Please read them carefully.
+                                These Terms form a legally binding agreement between you and Solyrix. Please read them carefully.
                             </p>
                         </section>
 
@@ -32,7 +32,7 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Description of Service</h2>
                             <p className="text-gray-600 mb-4">
-                                The Application is a [brief description, e.g., mobile software for solar energy management, project tracking, and related services] provided by Solyrix Studios. Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, non-sublicensable license to use the Application for your personal or internal business purposes.
+                                The Application is a [brief description, e.g., mobile software for solar energy management, project tracking, and related services] provided by Solyrix. Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, non-sublicensable license to use the Application for your personal or internal business purposes.
                             </p>
                             <p className="text-gray-600">
                                 We reserve the right to modify or discontinue, temporarily or permanently, the Application or any features within the Application with or without notice. You agree that we will not be liable to you or any third party for any modification, suspension, or discontinuance of the Application.
@@ -70,7 +70,7 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Intellectual Property</h2>
                             <p className="text-gray-600 mb-4">
-                                The Application and its entire contents, features, and functionality (including but not limited to all information, software, text, displays, images, video, and audio, and the design, selection, and arrangement thereof) are owned by Solyrix Studios or its licensors and are protected by United States and international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
+                                The Application and its entire contents, features, and functionality (including but not limited to all information, software, text, displays, images, video, and audio, and the design, selection, and arrangement thereof) are owned by Solyrix or its licensors and are protected by United States and international copyright, trademark, patent, trade secret, and other intellectual property or proprietary rights laws.
                             </p>
                             <p className="text-gray-600 mb-4">
                                 These Terms permit you to use the Application for your permitted use only. You must not copy, reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material in the Application, except as permitted by these Terms or with our prior written consent.
@@ -113,7 +113,7 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Limitation of Liability</h2>
                             <p className="text-gray-600 mb-4">
-                                To the fullest extent permitted by law, Solyrix Studios and its affiliates, officers, directors, employees, and agents will not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from: (a) your access to or use of or inability to access or use the Application; (b) any conduct or content of any third party; or (c) unauthorized access, use, or alteration of your transmissions or content.
+                                To the fullest extent permitted by law, Solyrix and its affiliates, officers, directors, employees, and agents will not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from: (a) your access to or use of or inability to access or use the Application; (b) any conduct or content of any third party; or (c) unauthorized access, use, or alteration of your transmissions or content.
                             </p>
                             <p className="text-gray-600">
                                 In no event will our aggregate liability exceed the greater of $100 or the amount you paid us in the past 12 months.
@@ -130,7 +130,7 @@ export default function TermsPage() {
                         <section className="border-t-2 border-gray-200 pt-6">
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4">Contact Us</h2>
                             <div className="space-y-2 text-gray-600">
-                                <p><strong>Solyrix Studios</strong></p>
+                                <p><strong>Solyrix</strong></p>
                                 <p>Website: <a href="https://solyrix.in" className="text-blue-500 hover:underline">https://solyrix.in</a></p>
                                 <p>Email: <a href="mailto:info@solyrix.in" className="text-blue-500 hover:underline">info@solyrix.in</a></p>
                                 <p>Country: India</p>

@@ -12,7 +12,7 @@ export default function PrivacyPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Privacy Policy</h2>
                             <p className="text-gray-600 mb-4">
-                                This Privacy Policy governs your use of the software application (“Application”) developed by Solyrix Studios (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix Studios.
+                                This Privacy Policy governs your use of the software application (“Application”) developed by Solyrix (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix.
                             </p>
                         </section>
 
@@ -79,7 +79,7 @@ export default function PrivacyPage() {
                                 <li className="ml-4"><strong>Legal Compliance:</strong> When required by law, regulation, or legal process (such as a subpoena).</li>
                                 <li className="ml-4"><strong>Protection and Safety:</strong> When necessary to protect our rights, prevent fraud, or ensure the safety of our users.</li>
                                 <li className="ml-4"><strong>Service Providers:</strong> With trusted third-party partners who help operate the Application, and who have agreed to confidentiality and data protection obligations.</li>
-                                <li className="ml-4"><strong>Business Transfers:</strong> In the event Solyrix Studios is involved in a merger, acquisition, or sale of assets, users will be notified of any change in data ownership or use.</li>
+                                <li className="ml-4"><strong>Business Transfers:</strong> In the event Solyrix is involved in a merger, acquisition, or sale of assets, users will be notified of any change in data ownership or use.</li>
                             </ul>
                             <p className="text-gray-600 mt-4 font-medium">
                                 We do not sell or rent your personal information to third parties.
@@ -137,7 +137,7 @@ export default function PrivacyPage() {
                         <section className="border-t-2 border-gray-200 pt-6">
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4">Contact Us</h2>
                             <div className="space-y-2 text-gray-600">
-                                <p><strong>Solyrix Studios</strong></p>
+                                <p><strong>Solyrix</strong></p>
                                 <p>Website: <a href="https://solyrix.in" className="text-blue-600 hover:underline">https://solyrix.in</a></p>
                                 <p>Email: <a href="mailto:info@solyrix.in" className="text-blue-600 hover:underline">info@solyrix.in</a></p>
                                 <p>Country: India</p>
