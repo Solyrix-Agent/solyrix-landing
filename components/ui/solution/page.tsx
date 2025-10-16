@@ -14,7 +14,7 @@ export default function Solution() {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                     <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card text-card-foreground shadow-sm h-full hover:shadow-xl transition-shadow duration-300 border-t-4 border-blue-500">
+                        <div className="rounded-lg border bg-card ">
                             <div className="p-6 pt-6">
                                 <div className="text-primary mb-4">
                                     <Headphones className="w-10 h-10 text-blue-500" />
@@ -41,7 +41,7 @@ export default function Solution() {
                         </div>
                     </div>
                     <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card text-card-foreground shadow-sm h-full hover:shadow-xl transition-shadow duration-300 border-t-4 border-blue-500">
+                        <div className="rounded-lg border bg-card ">
                             <div className="p-6 pt-6">
                                 <div className="text-primary mb-4">
                                     <TrendingUp className="w-10 h-10 text-blue-500" />
@@ -61,14 +61,14 @@ export default function Solution() {
                                     </li>
                                     <li className="flex items-start">
                                         <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Continuous compliance monitoring</span>
+                                        <span>compliance monitoring</span>
                                     </li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card text-card-foreground shadow-sm h-full hover:shadow-xl transition-shadow duration-300 border-t-4 border-blue-500">
+                        <div className="rounded-lg border bg-card ">
                             <div className="p-6 pt-6">
                                 <div className="text-primary mb-4">
                                     <Users className="w-10 h-10 text-blue-500" />
@@ -95,7 +95,7 @@ export default function Solution() {
                         </div>
                     </div>
                     <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card text-card-foreground shadow-sm h-full hover:shadow-xl transition-shadow duration-300 border-t-4 border-blue-500">
+                        <div className="rounded-lg border bg-card ">
                             <div className="p-6 pt-6">
                                 <div className="text-primary mb-4">
                                     <RefreshCw className="w-10 h-10 text-blue-500" />

@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="bg-blue-50">
+    <section className="bg-white">
       <div className="max-w-screen-xl mx-auto px-4 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-8">
         
         {/* LEFT: Text Content */}
