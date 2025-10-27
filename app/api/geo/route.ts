@@ -1,4 +1,4 @@
-import { put } from "@vercel/blob"
+import { put, list } from "@vercel/blob"
 import { fetchGeoForIp, isPrivateIp } from "./../../../lib/ip-geo"
 
 type LogEntry = {
@@ -30,29 +30,31 @@ async function writeLog(entry: LogEntry) {
 		const blobName = "ip_logs.jsonl"
 		const logLine = JSON.stringify(entry) + "\n"
 
-		// Try to read existing blob content and append
-		const existingUrl = process.env.IP_LOGS_BLOB_URL
+		// Find existing blob using list API
 		let existingContent = ""
-
-		if (existingUrl) {
-			try {
-				const response = await fetch(existingUrl)
+		
+		try {
+			const { blobs } = await list({
+				token: process.env.BLOB_READ_WRITE_TOKEN,
+			})
+			
+			const existingBlob = blobs.find((blob) => blob.pathname === blobName)
+			
+			if (existingBlob) {
+				const response = await fetch(existingBlob.url)
 				if (response.ok) {
 					existingContent = await response.text()
 				}
-			} catch {
-				// Blob doesn't exist yet or fetch failed, start fresh
 			}
+		} catch {
+			// Blob doesn't exist yet or list failed, start fresh
 		}
 
 		// Upload the updated content
-		const blob = await put(blobName, existingContent + logLine, {
+		await put(blobName, existingContent + logLine, {
 			access: "public",
 			token: process.env.BLOB_READ_WRITE_TOKEN,
 		})
-
-		// Store the blob URL in an environment variable for next time (in-memory only)
-		process.env.IP_LOGS_BLOB_URL = blob.url
 	} catch (e) {
 		// Swallow write errors but print to server console for visibility
 		console.error("Failed to write IP log:", e)
@@ -63,6 +65,9 @@ export async function GET(req: Request) {
 	const headers = req.headers
 	const ip = getClientIp(headers)
 	const ua = headers.get("user-agent")
+
+	console.log("Detected IP:", ip)
+	console.log("Has BLOB_READ_WRITE_TOKEN:", !!process.env.BLOB_READ_WRITE_TOKEN)
 
 	// If private/local IP, we won't call the external lookup provider
 	const geo = isPrivateIp(ip) ? null : await fetchGeoForIp(ip)
@@ -79,6 +84,8 @@ export async function GET(req: Request) {
 			"x-real-ip": headers.get("x-real-ip"),
 		},
 	}
+
+	console.log("Logging entry:", JSON.stringify(entry))
 
 	// Fire-and-forget write (await so we at least attempt to persist during the request)
 	await writeLog(entry)
