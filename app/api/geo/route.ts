@@ -1,4 +1,4 @@
-import { put, list } from "@vercel/blob"
+import { put, list, del } from "@vercel/blob"
 import { fetchGeoForIp, isPrivateIp } from "./../../../lib/ip-geo"
 
 type LogEntry = {
@@ -32,6 +32,7 @@ async function writeLog(entry: LogEntry) {
 
 		// Find existing blob using list API
 		let existingContent = ""
+		let existingBlobUrl = null
 		
 		try {
 			const { blobs } = await list({
@@ -42,6 +43,7 @@ async function writeLog(entry: LogEntry) {
 			const existingBlob = blobs.find((blob) => blob.pathname === blobName)
 			
 			if (existingBlob) {
+				existingBlobUrl = existingBlob.url
 				const response = await fetch(existingBlob.url)
 				if (response.ok) {
 					existingContent = await response.text()
@@ -51,10 +53,18 @@ async function writeLog(entry: LogEntry) {
 			// Blob doesn't exist yet or list failed, start fresh
 		}
 
+		// Delete existing blob if it exists
+		if (existingBlobUrl) {
+			await del(existingBlobUrl, {
+				token: process.env.BLOB_READ_WRITE_TOKEN,
+			})
+		}
+
 		// Upload the updated content
 		await put(blobName, existingContent + logLine, {
 			access: "public",
 			token: process.env.BLOB_READ_WRITE_TOKEN,
+			addRandomSuffix: false,
 		})
 	} catch (e) {
 		// Swallow write errors but print to server console for visibility
