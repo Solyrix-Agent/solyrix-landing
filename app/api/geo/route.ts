@@ -27,7 +27,7 @@ function getClientIp(headers: Headers) {
 
 async function writeLog(entry: LogEntry) {
 	try {
-		const blobName = "ip_logs.jsonl"
+		const blobName = "solyrix/ip_logs.jsonl"
 		const logLine = JSON.stringify(entry) + "\n"
 
 		// Find existing blob using list API
@@ -36,6 +36,7 @@ async function writeLog(entry: LogEntry) {
 		try {
 			const { blobs } = await list({
 				token: process.env.BLOB_READ_WRITE_TOKEN,
+				prefix: "solyrix/",
 			})
 			
 			const existingBlob = blobs.find((blob) => blob.pathname === blobName)

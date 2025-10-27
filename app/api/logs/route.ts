@@ -6,18 +6,29 @@ export async function GET(req: Request) {
 		const limit = parseInt(searchParams.get("limit") || "100")
 		const format = searchParams.get("format") || "json" // json or jsonl
 
+		console.log("Fetching logs with token:", !!process.env.BLOB_READ_WRITE_TOKEN)
+
 		// List blobs to find ip_logs.jsonl
 		const { blobs } = await list({
 			token: process.env.BLOB_READ_WRITE_TOKEN,
+			prefix: "solyrix/",
 		})
 
-		const logBlob = blobs.find((blob) => blob.pathname === "ip_logs.jsonl")
+		console.log("Found blobs:", blobs.map(b => b.pathname))
+
+		const logBlob = blobs.find((blob) => blob.pathname === "solyrix/ip_logs.jsonl")
 
 		if (!logBlob) {
+			console.log("No log blob found yet")
 			return new Response(
-				JSON.stringify({ error: "No logs found", logs: [] }),
+				JSON.stringify({ 
+					error: "No logs found yet. Visit /api/geo to create the first log.", 
+					total: 0,
+					returned: 0,
+					logs: [] 
+				}),
 				{
-					status: 404,
+					status: 200,
 					headers: { "Content-Type": "application/json" },
 				}
 			)
