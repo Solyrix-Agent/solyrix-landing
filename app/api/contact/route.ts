@@ -6,32 +6,28 @@ export async function POST(request: NextRequest) {
     const { name, email, mobile, companyName } = await request.json();
 
     if (!name || !email || !mobile || !companyName) {
-      return NextResponse.json(
-        { error: 'All fields are required' },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: 'All fields are required' }, { status: 400 });
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
-      return NextResponse.json(
-        { error: 'Invalid email format' },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: 'Invalid email format' }, { status: 400 });
     }
+
     const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || 'smtp.gmail.com',
-      port: parseInt(process.env.SMTP_PORT || '587'),
-      secure: process.env.SMTP_SECURE === 'true',
+      service: 'gmail',
       auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASSWORD,
+        type: 'OAuth2',
+        user: process.env.GMAIL_USER, // your Gmail or Workspace address
+        clientId: process.env.GOOGLE_CLIENT_ID,
+        clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+        refreshToken: process.env.GOOGLE_REFRESH_TOKEN,
       },
     });
 
     const mailOptions = {
-      from: process.env.SMTP_FROM || process.env.SMTP_USER,
-      to: process.env.CONTACT_EMAIL || process.env.SMTP_USER,
+      from: process.env.GMAIL_USER,
+      to: process.env.CONTACT_EMAIL || process.env.GMAIL_USER,
       subject: `New Contact Form Submission from ${name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
@@ -39,19 +35,12 @@ export async function POST(request: NextRequest) {
             New Contact Form Submission
           </h2>
           <div style="background-color: #f9fafb; padding: 20px; border-radius: 8px; margin: 20px 0;">
-            <p style="margin: 10px 0;">
-              <strong style="color: #4F46E5;">Name:</strong> ${name}
-            </p>
-            <p style="margin: 10px 0;">
-              <strong style="color: #4F46E5;">Email:</strong> 
+            <p><strong style="color: #4F46E5;">Name:</strong> ${name}</p>
+            <p><strong style="color: #4F46E5;">Email:</strong> 
               <a href="mailto:${email}" style="color: #2563EB;">${email}</a>
             </p>
-            <p style="margin: 10px 0;">
-              <strong style="color: #4F46E5;">Mobile:</strong> ${mobile}
-            </p>
-            <p style="margin: 10px 0;">
-              <strong style="color: #4F46E5;">Company Name:</strong> ${companyName}
-            </p>
+            <p><strong style="color: #4F46E5;">Mobile:</strong> ${mobile}</p>
+            <p><strong style="color: #4F46E5;">Company Name:</strong> ${companyName}</p>
           </div>
           <p style="color: #666; font-size: 12px; margin-top: 20px;">
             This email was sent from your website's contact form.
@@ -70,10 +59,7 @@ export async function POST(request: NextRequest) {
 
     await transporter.sendMail(mailOptions);
 
-    return NextResponse.json(
-      { message: 'Email sent successfully!' },
-      { status: 200 }
-    );
+    return NextResponse.json({ message: 'Email sent successfully!' }, { status: 200 });
   } catch (error) {
     console.error('Error sending email:', error);
     return NextResponse.json(
