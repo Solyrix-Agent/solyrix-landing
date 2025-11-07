@@ -5,8 +5,8 @@ export default function Navbar() {
         <nav className="bg-white sticky w-full z-20 top-0 start-0 border-b border-blue-200">
             <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
                 <a href="#" className="flex items-center space-x-3 rtl:space-x-reverse">
-                    <Image src="/logo.png" alt="Solyrix Logo" className="rounded-4xl" width={32} height={32} />
-                    <span className="self-center text-2xl font-semibold whitespace-nowrap text-blue-900">Solyrix</span>
+                    <Image src="/logo.svg" alt="Solyrix Logo" width={92} height={32} />
+                    {/* <span className="self-center text-2xl font-semibold whitespace-nowrap text-blue-900">Solyrix</span> */}
                 </a>
                 <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
                     <a href="#demo">

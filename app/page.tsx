@@ -12,7 +12,7 @@ export default function Home() {
       <Hero />
       <Analytics />
       <Solution />
-      <DebtCollectionDashboard />
+      {/* <DebtCollectionDashboard /> */}
       <Footer />
     </>
   )

@@ -11,13 +11,12 @@ export default function Footer() {
                     <div className="lg:col-span-1">
                         <Link href="/" className="flex items-center gap-3 mb-4">
                             <Image 
-                                src="/logo.png" 
+                                src="/logo.svg" 
                                 alt="Solyrix Logo" 
                                 width={120} 
                                 height={40}
-                                className="h-10 w-auto rounded-4xl"
+                                className="h-10 w-auto"
                             />
-                            <span className="self-center text-2xl font-semibold whitespace-nowrap text-white">Solyrix</span>
                         </Link>
                         <p className="text-sm text-gray-400 mb-6 max-w-xs">
                             Agentic AI solutions that independently transform customer interactions for the BFSI and Fintech industry.
@@ -94,8 +93,8 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-3">
                                 <Phone className="w-5 h-5 flex-shrink-0" />
-                                <a href="tel:+917003574257" className="hover:text-white transition-colors text-sm">
-                                    +91 7003574257
+                                <a href="tel:+919330218705" className="hover:text-white transition-colors text-sm">
+                                    +91 9330218705
                                 </a>
                             </li>
                         </ul>
