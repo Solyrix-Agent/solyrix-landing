@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { Calendar, Clock, Users, Plus, Loader2, CheckCircle2, XCircle, ExternalLink, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Calendar, Clock, Plus, Loader2, CheckCircle2, XCircle, ChevronLeft, ChevronRight } from 'lucide-react';
 import Navbar from '@/components/ui/navbar/page';
 import Footer from '@/components/ui/footer/page';
 
@@ -25,6 +25,9 @@ interface BusySlot {
 }
 
 export default function CalendarPage() {
+    // Force IST timezone
+    const IST_TIMEZONE = 'Asia/Kolkata';
+    
     const [events, setEvents] = useState<Event[]>([]);
     const [busySlots, setBusySlots] = useState<BusySlot[]>([]);
     const [loading, setLoading] = useState(false);
@@ -32,11 +35,21 @@ export default function CalendarPage() {
     const [error, setError] = useState('');
     const [currentMonth, setCurrentMonth] = useState(new Date());
 
+    // Get current date in IST
+    const getCurrentISTDate = () => {
+        const now = new Date();
+        const istDate = new Date(now.toLocaleString('en-US', { timeZone: IST_TIMEZONE }));
+        const year = istDate.getFullYear();
+        const month = String(istDate.getMonth() + 1).padStart(2, '0');
+        const day = String(istDate.getDate()).padStart(2, '0');
+        return `${year}-${month}-${day}`;
+    };
+
     // Form state
     const [formData, setFormData] = useState({
         summary: '',
         description: '',
-        date: new Date().toISOString().split('T')[0],
+        date: getCurrentISTDate(),
         startTime: '09:00',
         endTime: '10:00',
         attendeeEmail: '',
@@ -81,10 +94,7 @@ export default function CalendarPage() {
         setBookingSuccess(false);
 
         try {
-            // Get user's timezone automatically
-            const userTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-            
-            // Create date objects in user's local timezone
+            // Force IST timezone for all events
             const startDateTime = new Date(`${formData.date}T${formData.startTime}:00`);
             const endDateTime = new Date(`${formData.date}T${formData.endTime}:00`);
 
@@ -96,7 +106,7 @@ export default function CalendarPage() {
                     description: formData.description,
                     start: startDateTime.toISOString(),
                     end: endDateTime.toISOString(),
-                    timeZone: userTimeZone,
+                    timeZone: IST_TIMEZONE,
                     attendees: formData.attendeeEmail ? [{ email: formData.attendeeEmail }] : [],
                 }),
             });
@@ -107,7 +117,7 @@ export default function CalendarPage() {
             setFormData({
                 summary: '',
                 description: '',
-                date: new Date().toISOString().split('T')[0],
+                date: getCurrentISTDate(),
                 startTime: '09:00',
                 endTime: '10:00',
                 attendeeEmail: '',
@@ -144,37 +154,50 @@ export default function CalendarPage() {
 
     const isBusyDay = (date: Date | null) => {
         if (!date) return false;
-        const dateStr = date.toISOString().split('T')[0];
+        // Format date in IST
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, '0');
+        const day = String(date.getDate()).padStart(2, '0');
+        const dateStr = `${year}-${month}-${day}`;
+        
         return busySlots.some(slot => {
-            const slotDate = new Date(slot.start).toISOString().split('T')[0];
-            return slotDate === dateStr;
+            const slotDate = new Date(slot.start);
+            const slotDateIST = new Date(slotDate.toLocaleString('en-US', { timeZone: IST_TIMEZONE }));
+            const slotYear = slotDateIST.getFullYear();
+            const slotMonth = String(slotDateIST.getMonth() + 1).padStart(2, '0');
+            const slotDay = String(slotDateIST.getDate()).padStart(2, '0');
+            const slotDateStr = `${slotYear}-${slotMonth}-${slotDay}`;
+            return slotDateStr === dateStr;
         });
     };
 
     const isToday = (date: Date | null) => {
         if (!date) return false;
-        const today = new Date();
-        return date.toDateString() === today.toDateString();
+        const now = new Date();
+        const todayIST = new Date(now.toLocaleString('en-US', { timeZone: IST_TIMEZONE }));
+        return date.toDateString() === todayIST.toDateString();
     };
 
     const formatTime = (dateString: string) => {
-        return new Date(dateString).toLocaleTimeString('en-US', {
+        return new Date(dateString).toLocaleTimeString('en-IN', {
             hour: '2-digit',
             minute: '2-digit',
             hour12: true,
+            timeZone: IST_TIMEZONE,
         });
     };
 
     const formatDate = (dateString: string) => {
-        return new Date(dateString).toLocaleDateString('en-US', {
+        return new Date(dateString).toLocaleDateString('en-IN', {
             month: 'short',
             day: 'numeric',
             year: 'numeric',
+            timeZone: IST_TIMEZONE,
         });
     };
 
     const monthDays = getDaysInMonth(currentMonth);
-    const monthName = currentMonth.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    const monthName = currentMonth.toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: IST_TIMEZONE });
 
     return (
         <>
@@ -191,7 +214,7 @@ export default function CalendarPage() {
                                         <Plus className="h-5 w-5 text-blue-600" />
                                         Book New Event
                                     </CardTitle>
-                                    <CardDescription>Schedule a new meeting</CardDescription>
+                                    <CardDescription>Schedule a new meeting (Times in IST)</CardDescription>
                                 </CardHeader>
                                 {/* Added `flex-grow overflow-y-auto` */}
                                 <CardContent className="flex-grow overflow-y-auto">
@@ -349,18 +372,26 @@ export default function CalendarPage() {
                                         {monthDays.map((day, index) => {
                                             const isBusy = isBusyDay(day);
                                             const today = isToday(day);
+                                            // Format date in local timezone (YYYY-MM-DD)
+                                            const formatLocalDate = (date: Date | null) => {
+                                                if (!date) return '';
+                                                const year = date.getFullYear();
+                                                const month = String(date.getMonth() + 1).padStart(2, '0');
+                                                const day = String(date.getDate()).padStart(2, '0');
+                                                return `${year}-${month}-${day}`;
+                                            };
 
                                             return (
                                                 <button
                                                     key={index}
                                                     disabled={!day}
-                                                    onClick={() => day && setFormData({ ...formData, date: day.toISOString().split('T')[0] })}
+                                                    onClick={() => day && setFormData({ ...formData, date: formatLocalDate(day) })}
                                                     className={`
                           aspect-square p-2 rounded-lg text-sm font-medium transition-all
                           ${!day ? 'invisible' : ''}
                           ${today ? 'ring-2 ring-blue-600 ring-offset-2 dark:ring-offset-slate-950' : ''}
                           ${isBusy ? 'bg-red-100 text-red-700 dark:bg-red-950 dark:text-red-300' : 'hover:bg-blue-50 dark:hover:bg-blue-950'}
-                          ${formData.date === day?.toISOString().split('T')[0] ? 'bg-blue-600 text-white hover:bg-blue-700' : ''}
+                          ${formData.date === formatLocalDate(day) ? 'bg-blue-600 text-white hover:bg-blue-700' : ''}
                         `}
                                                 >
                                                     {day?.getDate()}
@@ -381,7 +412,7 @@ export default function CalendarPage() {
                                         <Clock className="h-5 w-5 text-purple-600" />
                                         Engaged Slots
                                     </CardTitle>
-                                    <CardDescription>Your scheduled meetings and appointments</CardDescription>
+                                    <CardDescription>Your scheduled meetings and appointments (IST)</CardDescription>
                                 </CardHeader>
                                 {/* Added `flex-grow overflow-y-auto` */}
                                 <CardContent className="flex-grow overflow-y-auto">
