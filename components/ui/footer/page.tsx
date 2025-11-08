@@ -91,12 +91,6 @@ export default function Footer() {
                                     info@solyrix.in
                                 </a>
                             </li>
-                            {/* <li className="flex items-center gap-3">
-                                <Phone className="w-5 h-5 flex-shrink-0" />
-                                <a href="tel:+919330218705" className="hover:text-white transition-colors text-sm">
-                                    +91 9330218705
-                                </a>
-                            </li> */}
                         </ul>
                     </div>
                 </div>

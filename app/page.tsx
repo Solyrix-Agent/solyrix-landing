@@ -1,5 +1,5 @@
 import Analytics from "@/components/ui/analytics/page"
-import DebtCollectionDashboard from "@/components/ui/demo/page"
+// import DebtCollectionDashboard from "@/components/ui/demo/page"
 import Footer from "@/components/ui/footer/page"
 import Hero from "@/components/ui/hero/page"
 import Navbar from "@/components/ui/navbar/page"

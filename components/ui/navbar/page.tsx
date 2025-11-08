@@ -9,7 +9,7 @@ export default function Navbar() {
                     {/* <span className="self-center text-2xl font-semibold whitespace-nowrap text-blue-900">Solyrix</span> */}
                 </a>
                 <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
-                    <a href="#demo">
+                    <a href="/calendar">
                         <button type="button" className="text-white bg-blue-500 hover:bg-blue-600 focus:ring-4 focus:outline-none focus:ring-blue-200 font-medium rounded-lg text-sm px-4 py-2 text-center">Request Demo</button>
                     </a>
                 </div>
