@@ -13,7 +13,7 @@ export default function About() {
                         <div className="text-center mb-16">
                             <h2 className="text-3xl md:text-4xl font-bold text-[#001F3F] mb-6">Our Team</h2>
                         </div>
-                        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                             {leaders.map((leader, index) => (
                                 <div key={index} className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 flex flex-col h-full">
                                     <div className="text-center flex flex-col flex-1">
@@ -55,30 +55,44 @@ export default function About() {
 const leaders = [
     {
         name: "Mrinmoy Halder",
-        role: "CEO",
-        bio: "Visionary leader driving innovation in AI and data analytics. Passionate about transforming businesses through technology solutions.",
+        role: "Co-Founder & CEO",
+        bio: "Product + operations outbound system",
         image: "/mrinmoy.png",
         linkedin: "https://www.linkedin.com/in/unixipher/"
     },
     {
         name: "Susmita Karmakar",
-        role: "CMO",
-        bio: "Visionary leader driving innovation in AI and data analytics. Passionate about transforming businesses through technology solutions.",
-        image: "/mrinmoy.png",
-        linkedin: "https://www.linkedin.com/in/unixipher/"
+        role: "Head of Marketing & Branding",
+        bio: "Marketing: brand + performance growth",
+        image: "/susmita.png",
+        linkedin: "https://www.linkedin.com/in/susmita-karmakar-5038b0274/"
+    },
+    {
+        name: "Shinjini Chakraborty",
+        role: "Head of Product Experience",
+        bio: "Product Experience: UX + workflow systems",
+        image: "/shinjini.png",
+        linkedin: "https://www.linkedin.com/in/shinjini-chakraborty/"
     },
     {
         name: "Deepan Sadhukhan",
-        role: "CTO",
-        bio: "Technical leader with expertise in AI/ML. Drives product innovation and technology strategy to deliver cutting-edge solutions.",
+        role: "Co-Founder & CTO",
+        bio: "AI + voice infra + platform engineering",
         image: "/deepan.png",
         linkedin: "https://www.linkedin.com/in/deepan-sadhukhan/"
     },
     {
         name: "Dr Deepsubhra Guha Roy",
-        role: "COO",
-        bio: "Associate Professor @ Institute of Engineering & Management - Associate Editor IET Software - Cloud Computing, IoT, ML, Data Orchestration Researcher",
+        role: "Advisor",
+        bio: "Finance & strategy",
         image: "/deep.png",
         linkedin: "https://www.linkedin.com/in/deepsubhra-guha-roy-phd-18787a124/"
+    },
+    {
+        name: "Md Farhan Anis",
+        role: "Head of Growth",
+        bio: "Partnerships + sales",
+        image: "/farhan.png",
+        linkedin: "https://www.linkedin.com/in/farhananis005/"
     },
 ];
