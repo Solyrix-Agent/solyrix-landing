@@ -14,7 +14,7 @@ export default function Hero() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
             <a
-              href="/calendar"
+              href="https://calendar.app.google/KjgKDKY4gxv91uwg9"
               className="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-white rounded-lg bg-blue-500 hover:bg-blue-600 focus:ring-4 focus:outline-none focus:ring-blue-200"
             >
               Request Demo

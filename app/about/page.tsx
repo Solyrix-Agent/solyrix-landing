@@ -13,7 +13,7 @@ export default function About() {
                         <div className="text-center mb-16">
                             <h2 className="text-3xl md:text-4xl font-bold text-[#001F3F] mb-6">Our Team</h2>
                         </div>
-                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                             {leaders.map((leader, index) => (
                                 <div key={index} className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 flex flex-col h-full">
                                     <div className="text-center flex flex-col flex-1">
@@ -56,6 +56,13 @@ const leaders = [
     {
         name: "Mrinmoy Halder",
         role: "CEO",
+        bio: "Visionary leader driving innovation in AI and data analytics. Passionate about transforming businesses through technology solutions.",
+        image: "/mrinmoy.png",
+        linkedin: "https://www.linkedin.com/in/unixipher/"
+    },
+    {
+        name: "Susmita Karmakar",
+        role: "CMO",
         bio: "Visionary leader driving innovation in AI and data analytics. Passionate about transforming businesses through technology solutions.",
         image: "/mrinmoy.png",
         linkedin: "https://www.linkedin.com/in/unixipher/"
