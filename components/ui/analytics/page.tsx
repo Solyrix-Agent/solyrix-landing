@@ -22,7 +22,7 @@ export default function Analytics() {
                         Industry-Leading <span className="text-gradient bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">Agentic AI</span> Platform
                     </h2>
                     <p className="section-description text-lg text-gray-600">
-                        Voice AI Agents that revolutionize BFSI operations with independent decision-making capabilities
+                        Voice AI Agents that revolutionize calling operations with independent decision-making capabilities
                     </p>
                 </div>
 
@@ -326,7 +326,7 @@ export default function Analytics() {
                                     <div className="md:w-1/2 mb-8 md:mb-0 md:pr-8">
                                         <h3 className="text-3xl font-bold mb-3 text-black">Voice AI Agents</h3>
                                         <p className="text-gray-600 mb-4">
-                                            Intelligent voice bots that handle customer interactions across various BFSI use cases with human-like conversation
+                                            Intelligent voice bots that handle customer interactions across various use cases with human-like conversation
                                         </p>
                                         <ul className="space-y-2">
                                             <li className="flex items-start">
