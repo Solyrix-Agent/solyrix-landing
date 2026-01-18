@@ -18,6 +18,11 @@
   --color-brand-tan: #D4B483;
   --color-brand-green: #06725B;
 
+  /* Dark Mode Specific */
+  --color-dark-bg: #0A0A0F;
+  --color-dark-surface: #12121A;
+  --color-dark-elevated: #1A1A25;
+
   /* Standard Shadcn/UI mappings */
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -135,50 +140,54 @@
 }
 
 .dark {
-  /* Navy Theme for Dark Mode */
-  --background: #001A8F;
-  /* Navy */
+  /* Rich Black Theme - Awwards Level */
+  --background: #0A0A0F;
   --foreground: #FAF7E8;
-  /* Cream */
 
-  --card: #001A8F;
+  /* Elevated surfaces with subtle blue tint */
+  --card: #12121A;
   --card-foreground: #FAF7E8;
 
-  --popover: #001A8F;
+  --popover: #12121A;
   --popover-foreground: #FAF7E8;
 
+  /* Primary stays vibrant */
   --primary: #5271FF;
   --primary-foreground: #FFFFFF;
 
-  --secondary: #001570;
+  /* Subtle elevated surfaces */
+  --secondary: #1A1A25;
   --secondary-foreground: #FAF7E8;
 
-  --muted: #001570;
-  --muted-foreground: #A0A0A0;
+  --muted: #1A1A25;
+  --muted-foreground: #9CA3AF;
 
-  --accent: #001570;
+  --accent: #1A1A25;
   --accent-foreground: #FAF7E8;
 
-  --destructive: #7f1d1d;
+  --destructive: #ef4444;
   --destructive-foreground: #fafafa;
 
-  --border: rgba(250, 247, 232, 0.1);
-  --input: rgba(250, 247, 232, 0.1);
+  /* Borders with subtle glow potential */
+  --border: rgba(82, 113, 255, 0.15);
+  --input: rgba(82, 113, 255, 0.15);
   --ring: rgba(82, 113, 255, 0.4);
 
+  /* Charts - brighter for dark mode */
   --chart-1: #5271FF;
-  --chart-2: #3b82f6;
+  --chart-2: #7C9AFF;
   --chart-3: #D4B483;
-  --chart-4: #06725B;
+  --chart-4: #10B981;
   --chart-5: #FAF7E8;
 
-  --sidebar: #001A8F;
+  /* Sidebar */
+  --sidebar: #0A0A0F;
   --sidebar-foreground: #FAF7E8;
   --sidebar-primary: #5271FF;
   --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #001570;
+  --sidebar-accent: #1A1A25;
   --sidebar-accent-foreground: #FAF7E8;
-  --sidebar-border: rgba(250, 247, 232, 0.1);
+  --sidebar-border: rgba(82, 113, 255, 0.15);
   --sidebar-ring: rgba(82, 113, 255, 0.4);
 }
 
@@ -205,9 +214,40 @@
   }
 }
 
-.bg-dot-pattern {
-  background-image: radial-gradient(var(--color-brand-tan) 1px, transparent 1px);
-  background-size: 24px 24px;
-  /* Optional fade mask for better blending */
-  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+/* Dark mode utilities */
+.dark .glass {
+  background: rgba(18, 18, 26, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(82, 113, 255, 0.1);
+}
+
+.dark .glow-blue {
+  box-shadow: 0 0 40px rgba(82, 113, 255, 0.15);
+}
+
+.dark .glow-text {
+  text-shadow: 0 0 30px rgba(82, 113, 255, 0.3);
+}
+
+/* Smooth theme transitions */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body {
+  background: #0A0A0F;
+}
+
+/* Radial glow for hero sections in dark mode */
+.dark .hero-glow::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 600px;
+  background: radial-gradient(ellipse, rgba(82, 113, 255, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
 }

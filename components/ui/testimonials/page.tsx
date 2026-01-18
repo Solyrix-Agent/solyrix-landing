@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useEffect, useState, useRef } from "react";
 import { cn } from "@/lib/utils";
+import React, { useEffect, useRef, useState } from "react";
 
 const testimonials = [
     {
@@ -62,7 +62,7 @@ const testimonials = [
 
 export default function InfiniteTestimonials() {
     return (
-        <section className="py-24 bg-brand-cream relative overflow-hidden">
+        <section className="py-24 bg-brand-cream dark:bg-transparent relative overflow-hidden transition-colors duration-300">
             {/* Header Section from Reference */}
             <div className="text-center max-w-4xl mx-auto mb-20 px-6">
                 <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
@@ -100,18 +100,18 @@ const VerticalColumn = ({ items, duration, reverse = false }: { items: typeof te
         >
             {/* Render items 4 times for infinite loop */}
             {[...items, ...items, ...items, ...items].map((item, idx) => (
-                <div key={idx} className="p-8 rounded-3xl bg-white border border-brand-tan/20 shadow-sm hover:shadow-md transition-shadow">
+                <div key={idx} className="p-8 rounded-3xl bg-white dark:bg-[#12121A] border border-brand-tan/20 dark:border-brand-blue/15 shadow-sm hover:shadow-md dark:hover:shadow-brand-blue/5 transition-shadow">
                     <div className="flex items-center gap-4 mb-6">
-                        <div className="h-10 w-10 rounded-full bg-gray-100 overflow-hidden relative">
+                        <div className="h-10 w-10 rounded-full bg-gray-100 dark:bg-white/10 overflow-hidden relative">
                             {/* Placeholder avatar */}
                             <img src={item.img} alt={item.name} className="h-full w-full object-cover grayscale opacity-80" />
                         </div>
                         <div>
-                            <h4 className="font-semibold text-brand-navy text-sm">{item.name}</h4>
-                            <p className="text-xs text-brand-navy/50">{item.title}</p>
+                            <h4 className="font-semibold text-brand-navy dark:text-white text-sm">{item.name}</h4>
+                            <p className="text-xs text-brand-navy/50 dark:text-brand-cream/50">{item.title}</p>
                         </div>
                     </div>
-                    <p className="text-brand-navy/80 text-sm leading-relaxed">
+                    <p className="text-brand-navy/80 dark:text-brand-cream/80 text-sm leading-relaxed">
                         &quot;{item.quote}&quot;
                     </p>
                 </div>

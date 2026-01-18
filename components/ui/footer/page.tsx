@@ -1,9 +1,9 @@
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="relative bg-brand-cream dark:bg-[#001525] pt-20 overflow-hidden transition-colors duration-500">
+    <footer className="relative bg-brand-cream dark:bg-[#0A0A0F] pt-20 overflow-hidden transition-colors duration-300">
       <div className="mx-auto w-full max-w-screen-xl px-6 relative z-10">
         <div className="flex flex-col md:flex-row justify-between items-start gap-12 mb-20">
 
@@ -15,9 +15,8 @@ export default function Footer() {
                 alt="Solyrix Logo"
                 width={100}
                 height={32}
-                className="h-8 w-auto object-contain dark:brightness-200 dark:grayscale"
+                className="h-8 w-auto object-contain dark:brightness-200 dark:invert"
               />
-              {/* <span className="font-bold text-brand-navy dark:text-white text-xl tracking-tight">Solyrix</span> */}
             </Link>
 
             <div className="flex flex-col gap-2 text-sm text-brand-navy/60 dark:text-brand-cream/50">
@@ -63,13 +62,13 @@ export default function Footer() {
 
       {/* Large Watermark Text */}
       <div className="w-full flex justify-center items-end pointer-events-none select-none overflow-hidden leading-none pb-10">
-        <h1 className="text-[15vw] md:text-[20vw] font-bold text-brand-navy opacity-[0.03] tracking-tighter whitespace-nowrap">
+        <h1 className="text-[15vw] md:text-[20vw] font-bold text-brand-navy dark:text-brand-blue opacity-[0.03] dark:opacity-[0.08] tracking-tighter whitespace-nowrap">
           SOLYRIX
         </h1>
       </div>
 
-      {/* Optional: Glass-like overlay on the text if strictly requested, but opacity usually handles 'fade' */}
-      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-brand-cream from-10% to-transparent pointer-events-none" />
+      {/* Gradient fade overlay */}
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-brand-cream dark:from-[#0A0A0F] from-10% to-transparent pointer-events-none" />
     </footer>
   );
 }

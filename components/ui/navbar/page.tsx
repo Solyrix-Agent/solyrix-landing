@@ -1,14 +1,16 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import Link from "next/link";
-import Image from "next/image";
+import { useTheme } from "@/components/theme-provider";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Sun, Moon } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useState } from "react";
 
 export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const { resolvedTheme, toggleTheme } = useTheme();
 
     // Handle scroll effect for aesthetic
     useEffect(() => {
@@ -24,8 +26,8 @@ export default function Navbar() {
             <div className="fixed top-0 inset-x-0 z-50 flex justify-center p-4">
                 <nav
                     className={`flex items-center justify-between py-2 px-4 rounded-full border transition-all duration-300 w-full max-w-5xl ${scrolled
-                        ? "bg-brand-cream/90 dark:bg-brand-navy/90 backdrop-blur-md shadow-md border-brand-tan/20 dark:border-white/10"
-                        : "bg-brand-cream/80 dark:bg-brand-navy/80 backdrop-blur-sm border-transparent"
+                        ? "bg-brand-cream/90 dark:bg-[#12121A]/90 backdrop-blur-md shadow-md border-brand-tan/20 dark:border-brand-blue/20 dark:shadow-brand-blue/5"
+                        : "bg-brand-cream/80 dark:bg-[#12121A]/80 backdrop-blur-sm border-transparent"
                         }`}
                 >
                     {/* Logo */}
@@ -35,7 +37,7 @@ export default function Navbar() {
                             alt="Solyrix"
                             width={120}
                             height={40}
-                            className="h-8 w-auto object-contain dark:brightness-200 dark:grayscale"
+                            className="h-8 w-auto object-contain dark:brightness-200 dark:invert"
                             priority
                         />
                     </Link>
@@ -51,10 +53,15 @@ export default function Navbar() {
                     <div className="flex items-center gap-3 ml-auto">
                         {/* Theme Toggle */}
                         <button
-                            className="p-2 text-brand-navy/60 hover:text-brand-navy dark:text-brand-cream/60 dark:hover:text-brand-cream transition-colors rounded-full hover:bg-brand-tan/10 dark:hover:bg-white/5 cursor-default"
+                            onClick={toggleTheme}
+                            className="p-2 text-brand-navy/60 hover:text-brand-navy dark:text-brand-cream/60 dark:hover:text-brand-cream transition-colors rounded-full hover:bg-brand-tan/10 dark:hover:bg-brand-blue/10 cursor-pointer"
                             aria-label="Toggle Theme"
                         >
-                            <Moon className="w-5 h-5" />
+                            {resolvedTheme === 'dark' ? (
+                                <Sun className="w-5 h-5 transition-transform hover:rotate-45" />
+                            ) : (
+                                <Moon className="w-5 h-5 transition-transform hover:-rotate-12" />
+                            )}
                         </button>
 
                         <Link
@@ -64,7 +71,7 @@ export default function Navbar() {
                             Login
                         </Link>
 
-                        <Button className="rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black hover:opacity-90 text-white px-5 h-9 shadow-lg shadow-black/20 text-sm transition-opacity hidden sm:flex">
+                        <Button className="rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:opacity-90 text-white px-5 h-9 shadow-lg shadow-black/20 dark:shadow-brand-blue/20 text-sm transition-opacity hidden sm:flex">
                             Sign Up
                         </Button>
 
@@ -85,7 +92,7 @@ export default function Navbar() {
 
             {/* Mobile Menu Overlay */}
             {isMenuOpen && (
-                <div className="fixed inset-0 z-40 bg-brand-cream dark:bg-brand-navy pt-24 px-6 md:hidden animate-in fade-in slide-in-from-top-10 duration-200">
+                <div className="fixed inset-0 z-40 bg-brand-cream dark:bg-[#0A0A0F] pt-24 px-6 md:hidden animate-in fade-in slide-in-from-top-10 duration-200">
                     <div className="flex flex-col space-y-6 text-center">
                         <MobileNavLink href="/pricing" onClick={() => setIsMenuOpen(false)}>
                             Pricing
@@ -96,11 +103,11 @@ export default function Navbar() {
                         <MobileNavLink href="/contact" onClick={() => setIsMenuOpen(false)}>
                             Contact
                         </MobileNavLink>
-                        <hr className="border-brand-tan/20 dark:border-white/10" />
+                        <hr className="border-brand-tan/20 dark:border-brand-blue/20" />
                         <MobileNavLink href="/login" onClick={() => setIsMenuOpen(false)}>
                             Login
                         </MobileNavLink>
-                        <Button className="w-full rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black text-white h-12 text-lg shadow-xl">
+                        <Button className="w-full rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy text-white h-12 text-lg shadow-xl">
                             Sign Up
                         </Button>
                     </div>

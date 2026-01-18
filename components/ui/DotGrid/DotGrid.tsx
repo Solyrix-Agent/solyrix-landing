@@ -1,7 +1,8 @@
 'use client';
-import { useRef, useEffect, useCallback, useMemo } from 'react';
 import { gsap } from 'gsap';
 import { InertiaPlugin } from 'gsap/InertiaPlugin';
+import { useCallback, useEffect, useMemo, useRef } from 'react';
+import AnimatedBeams from './AnimatedBeams';
 import './DotGrid.css';
 
 if (typeof window !== 'undefined') {
@@ -289,7 +290,8 @@ const DotGrid: React.FC<DotGridProps> = ({
     return (
         <section className={`dot-grid ${className}`} style={style}>
             <div ref={wrapperRef} className="dot-grid__wrap">
-                <canvas ref={canvasRef} className="dot-grid__canvas" />
+                <canvas ref={canvasRef} className="dot-grid__canvas" style={{ display: 'none' }} />
+                <AnimatedBeams />
             </div>
         </section>
     );

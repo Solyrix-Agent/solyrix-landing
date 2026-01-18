@@ -50,14 +50,14 @@ export default function TrustedBy() {
                         repeat: Infinity,
                         ease: "linear",
                     }}
-                    whileHover={{ scale: 1.05 }} // Subtle effect on container hover, or we can pause standard animation
+                    whileHover={{ scale: 1.05 }}
                     style={{ width: "max-content" }}
                 >
                     {/* Render logos repeated 4 times to ensure smooth loop for wide screens */}
                     {[...logos, ...logos, ...logos, ...logos].map((logo, index) => (
                         <div
                             key={index}
-                            className="relative w-32 h-12 md:w-40 md:h-16 flex items-center justify-center opacity-60 hover:opacity-100 transition-opacity grayscale hover:grayscale-0 duration-300 group"
+                            className="relative w-32 h-12 md:w-40 md:h-16 flex items-center justify-center opacity-60 hover:opacity-100 transition-opacity grayscale hover:grayscale-0 dark:invert dark:brightness-200 dark:hover:invert-0 dark:hover:brightness-100 duration-300 group"
                         >
                             <img
                                 src={logo.img}
@@ -67,24 +67,6 @@ export default function TrustedBy() {
                         </div>
                     ))}
                 </motion.div>
-
-                {/* Hover overlay to pause animation - implemented via CSS on parent commonly, 
-            but for Framer Motion purely we can use hover on the motion div itself to control speed, 
-            or simpler: CSS-based pause if we used CSS animations. 
-            
-            With Framer Motion's 'animate', pausing is trickier without useMotionValue/useAnimationFrame 
-            or switching variants.
-            
-            Let's stick to the simple linear motion first. 
-            The user asked for "Hover Effect: Slow down or pause".
-            
-            I'll actually stick to CSS animation for the marquee logic if I want easy pause-on-hover 
-            without complex Framer state management, OR I can just use the previous Tailwind approach 
-            which worked perfectly (InfiniteTestimonials). 
-            
-            BUT the user explicitly requested "Framer Motion".
-            So using Framer Motion:
-        */}
             </div>
         </section>
     );
