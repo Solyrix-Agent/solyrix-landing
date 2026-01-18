@@ -15,11 +15,11 @@ export default function Analytics() {
     };
 
     return (
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-transparent">
             <div className="container mx-auto px-4">
                 <div className="text-center max-w-3xl mx-auto mb-12" style={{ opacity: 1, transform: 'none' }}>
-                    <h2 className="section-title text-4xl font-bold mb-4 text-black">
-                        Industry-Leading <span className="text-gradient bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">Agentic AI</span> Platform
+                    <h2 className="section-title text-4xl font-bold mb-4 text-brand-navy dark:text-white">
+                        Industry-Leading <span className="text-gradient bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Agentic AI</span> Platform
                     </h2>
                     <p className="section-description text-lg text-gray-600">
                         Voice AI Agents that revolutionize calling operations with independent decision-making capabilities

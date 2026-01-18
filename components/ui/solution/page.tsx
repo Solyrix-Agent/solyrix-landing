@@ -1,128 +1,126 @@
-import { Headphones, TrendingUp, Users, RefreshCw, Check } from 'lucide-react';
+import { cn } from "@/lib/utils";
+import {
+    Terminal,
+    Zap,
+    DollarSign,
+    Cloud,
+    Share2,
+    ShieldCheck,
+    Sliders,
+    Heart,
+} from "lucide-react";
+
+const features = [
+    {
+        title: "Built for developers",
+        description: "Built for engineers, developers, dreamers, thinkers and doers.",
+        icon: <Terminal className="w-6 h-6" />,
+    },
+    {
+        title: "Ease of use",
+        description: "It's as easy as using an Apple, and as expensive as buying one.",
+        icon: <Zap className="w-6 h-6" />,
+    },
+    {
+        title: "Pricing like no other",
+        description:
+            "Our prices are best in the market. No cap, no lock, no credit card required.",
+        icon: <DollarSign className="w-6 h-6" />,
+    },
+    {
+        title: "100% Uptime guarantee",
+        description: "We just cannot be taken down by anyone.",
+        icon: <Cloud className="w-6 h-6" />,
+    },
+    {
+        title: "Multi-tenant Architecture",
+        description: "You can simply share passwords instead of buying new seats",
+        icon: <Share2 className="w-6 h-6" />,
+    },
+    {
+        title: "24/7 Customer Support",
+        description:
+            "We are available a 100% of the time. Atleast our AI Agents are.",
+        icon: <ShieldCheck className="w-6 h-6" />,
+    },
+    {
+        title: "Money back guarantee",
+        description: "If you donot like Solyrix, we will convince you to like us.",
+        icon: <Sliders className="w-6 h-6" />,
+    },
+    {
+        title: "And everything else",
+        description: "I just ran out of copy ideas. Accept my sincere apologies",
+        icon: <Heart className="w-6 h-6" />,
+    },
+];
 
 export default function Solution() {
     return (
-        <section className="py-16 bg-gray-50">
-            <div className="container mx-auto px-4">
-                <div className="text-center max-w-3xl mx-auto mb-12" style={{ opacity: 1, transform: 'none' }}>
-                    <h2 className="text-3xl font-bold mb-4 text-black">
-                        Advanced <span className="text-gradient">Agentic AI</span> Solutions
+        <section className="py-16 md:py-24 bg-transparent relative z-10">
+            <div className="container mx-auto px-4 max-w-7xl">
+                <div className="text-center max-w-3xl mx-auto mb-16">
+                    <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
+                        Packed with <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Thousands</span> of Features
                     </h2>
-                    <p className="text-gray-600">
-                        AI agents that operate independently to transform every customer interaction in banking and financial services
+                    <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60">
+                        Everything you need to build and scale your autonomous agentic workflow.
                     </p>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card ">
-                            <div className="p-6 pt-6">
-                                <div className="text-primary mb-4">
-                                    <Headphones className="w-10 h-10 text-blue-500" />
-                                </div>
-                                <h3 className="text-xl font-semibold mb-3 text-black">AI-Powered Telesales</h3>
-                                <p className="text-gray-600 mb-4">
-                                    AI agents that independently optimize sales conversations and drive conversions
-                                </p>
-                                <ul className="text-sm text-gray-600 space-y-2">
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Automated lead qualification</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Self-learning pitch optimization</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Proactive objection handling</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card ">
-                            <div className="p-6 pt-6">
-                                <div className="text-primary mb-4">
-                                    <TrendingUp className="w-10 h-10 text-blue-500" />
-                                </div>
-                                <h3 className="text-xl font-semibold mb-3 text-black">Intelligent Collections</h3>
-                                <p className="text-gray-600 mb-4">
-                                    AI agents that manage collection strategies and customer outreach
-                                </p>
-                                <ul className="text-sm text-gray-600 space-y-2">
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Define payment models</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Dynamic contact optimization</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>compliance monitoring</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card ">
-                            <div className="p-6 pt-6">
-                                <div className="text-primary mb-4">
-                                    <Users className="w-10 h-10 text-blue-500" />
-                                </div>
-                                <h3 className="text-xl font-semibold mb-3 text-black">Smart Customer Service</h3>
-                                <p className="text-gray-600 mb-4">
-                                    Agentic AI that independently resolves customer issues and improves satisfaction
-                                </p>
-                                <ul className="text-sm text-gray-600 space-y-2">
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Sentiment analysis</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Self-guided issue resolution</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Adaptive quality optimization</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div style={{ opacity: 1, transform: 'none' }}>
-                        <div className="rounded-lg border bg-card ">
-                            <div className="p-6 pt-6">
-                                <div className="text-primary mb-4">
-                                    <RefreshCw className="w-10 h-10 text-blue-500" />
-                                </div>
-                                <h3 className="text-xl font-semibold mb-3 text-black">Predictive Renewals</h3>
-                                <p className="text-gray-600 mb-4">
-                                    AI agents that proactively manage retention and renewal opportunities
-                                </p>
-                                <ul className="text-sm text-gray-600 space-y-2">
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Predictive churn prevention</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Self-triggered renewal alerts</span>
-                                    </li>
-                                    <li className="flex items-start">
-                                        <Check className="text-green-500 mt-1 mr-2 w-4 h-4 flex-shrink-0" />
-                                        <span>Adaptive retention strategies</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 relative z-10 py-6 md:py-10 max-w-7xl mx-auto dark:border-brand-tan/10">
+                    {features.map((feature, index) => (
+                        <Feature key={feature.title} {...feature} index={index} />
+                    ))}
                 </div>
             </div>
         </section>
-    )
+    );
 }
+
+const Feature = ({
+    title,
+    description,
+    icon,
+    index,
+}: {
+    title: string;
+    description: string;
+    icon: React.ReactNode;
+    index: number;
+}) => {
+    return (
+        <div
+            className={cn(
+                "flex flex-col py-8 px-6 md:py-10 md:px-10 relative group/feature border-brand-tan/20 transition-all duration-300 hover:rounded-2xl overflow-hidden",
+                // Borders for Desktop (LG - 4 cols)
+                "lg:border-r lg:border-b-0",
+                ((index === 0 || index === 4) && "lg:border-l"),
+                (index < 4 && "lg:border-b"),
+
+                // Borders for Tablet (MD - 2 cols)
+                "md:border-r md:border-b md:odd:border-r-0 md:[&:nth-child(2n)]:border-r-0", // simplify: just rely on clean grid lines logic or kept simple
+
+                // Mobile: Add bottom border to all except last
+                "border-b last:border-b-0 lg:last:border-b-0",
+
+                "dark:border-white/10"
+            )}
+        >
+            {/* Glassmorph effect on hover with metallic silk finish */}
+            <div className="absolute inset-0 bg-gradient-to-br from-white/80 via-brand-cream/60 to-brand-tan/40 opacity-0 group-hover/feature:opacity-100 transition duration-300 pointer-events-none backdrop-blur-sm dark:from-white/10 dark:via-brand-navy/60 dark:to-black/40" />
+
+            <div className="mb-4 relative z-10 text-brand-navy dark:text-brand-cream/90 transition-colors">
+                {icon}
+            </div>
+            <div className="text-lg font-bold mb-2 relative z-10">
+                <div className="absolute left-0 inset-y-0 h-6 group-hover/feature:h-8 w-1 rounded-tr-full rounded-br-full bg-neutral-300 dark:bg-neutral-600 group-hover/feature:bg-brand-blue transition-all duration-200 origin-center -ml-6 md:-ml-10" />
+                <span className="group-hover/feature:translate-x-2 transition duration-200 inline-block text-brand-navy dark:text-brand-cream">
+                    {title}
+                </span>
+            </div>
+            <p className="text-sm text-brand-navy/60 dark:text-brand-cream/60 max-w-xs relative z-10 font-medium leading-relaxed">
+                {description}
+            </p>
+        </div>
+    );
+};

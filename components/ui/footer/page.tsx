@@ -1,139 +1,75 @@
-import { Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1a1f2e] text-gray-300">
-      <div className="mx-auto w-full max-w-screen-xl px-6 py-12 lg:py-16">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {/* Company Info */}
-          <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-3 mb-4">
+    <footer className="relative bg-brand-cream dark:bg-[#001525] pt-20 overflow-hidden transition-colors duration-500">
+      <div className="mx-auto w-full max-w-screen-xl px-6 relative z-10">
+        <div className="flex flex-col md:flex-row justify-between items-start gap-12 mb-20">
+
+          {/* Left Column: Brand & Copyright */}
+          <div className="flex flex-col gap-6 max-w-xs">
+            <Link href="/" className="flex items-center gap-2">
               <Image
                 src="/logo.svg"
                 alt="Solyrix Logo"
-                width={120}
-                height={40}
-                className="h-10 w-auto"
+                width={100}
+                height={32}
+                className="h-8 w-auto object-contain dark:brightness-200 dark:grayscale"
               />
+              {/* <span className="font-bold text-brand-navy dark:text-white text-xl tracking-tight">Solyrix</span> */}
             </Link>
-            <p className="text-sm text-gray-400 mb-6 max-w-xs">
-              Agentic AI solutions that independently transform customer
-              interactions for a versatile number of industries.
-            </p>
-            {/* <div className="flex gap-4">
-                            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-                                <Linkedin className="w-5 h-5" />
-                                <span className="sr-only">LinkedIn</span>
-                            </Link>
-                            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-                                <Instagram className="w-5 h-5" />
-                                <span className="sr-only">Instagram</span>
-                            </Link>
-                        </div> */}
+
+            <div className="flex flex-col gap-2 text-sm text-brand-navy/60 dark:text-brand-cream/50">
+              <p>Copyright © 2025 Solyrix.</p>
+              <p>All rights reserved.</p>
+            </div>
           </div>
 
-          {/* Products */}
-          <div>
-            <h2 className="mb-6 text-base font-semibold text-white">
-              Products
-            </h2>
-            <ul className="text-gray-400 space-y-3">
-              <li>
-                <Link href="#" className="hover:text-white transition-colors">
-                  Voice AI Agents
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="hover:text-white transition-colors">
-                  Speech Analytics
-                </Link>
-              </li>
-            </ul>
-          </div>
+          {/* Right Columns: Links */}
+          <div className="flex flex-wrap gap-12 md:gap-24">
+            {/* Column 1 */}
+            <div className="flex flex-col gap-4">
+              <h4 className="font-semibold text-brand-navy dark:text-white text-sm">Product</h4>
+              <ul className="flex flex-col gap-3 text-sm text-brand-navy/60 dark:text-brand-cream/60">
+                <li><Link href="#" className="hover:text-brand-navy dark:hover:text-white transition-colors">Pricing</Link></li>
+                <li><Link href="#" className="hover:text-brand-navy dark:hover:text-white transition-colors">Voice Agents</Link></li>
+                <li><Link href="#" className="hover:text-brand-navy dark:hover:text-white transition-colors">Analytics</Link></li>
+              </ul>
+            </div>
 
-          {/* Company */}
-          <div>
-            <h2 className="mb-6 text-base font-semibold text-white">Company</h2>
-            <ul className="text-gray-400 space-y-3">
-              <li>
-                <Link
-                  href="/about"
-                  className="hover:text-white transition-colors"
-                >
-                  About Us
-                </Link>
-              </li>
-              {/* <li>
-                                <Link href="#" className="hover:text-white transition-colors">
-                                    Careers
-                                </Link>
-                            </li> */}
-              <li>
-                <Link
-                  href="/contact"
-                  className="hover:text-white transition-colors"
-                >
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
+            {/* Column 2 */}
+            <div className="flex flex-col gap-4">
+              <h4 className="font-semibold text-brand-navy dark:text-white text-sm">Company</h4>
+              <ul className="flex flex-col gap-3 text-sm text-brand-navy/60 dark:text-brand-cream/60">
+                <li><Link href="/about" className="hover:text-brand-navy dark:hover:text-white transition-colors">About</Link></li>
+                <li><Link href="/contact" className="hover:text-brand-navy dark:hover:text-white transition-colors">Contact</Link></li>
+                <li><Link href="#" className="hover:text-brand-navy dark:hover:text-white transition-colors">Blog</Link></li>
+              </ul>
+            </div>
 
-          {/* Contact Us */}
-          <div>
-            <h2 className="mb-6 text-base font-semibold text-white">
-              Contact Us
-            </h2>
-            <ul className="text-gray-400 space-y-4">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0" />
-                <span className="text-sm">
-                  10th Floor IEDC
-                  <br />
-                  Godrej Genesis
-                  <br />
-                  Sector V, Bidhannagar
-                  <br />
-                  Kolkata 700091
-                </span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail className="w-5 h-5 flex-shrink-0" />
-                <a
-                  href="mailto:info@solyrix.in"
-                  className="hover:text-white transition-colors text-sm"
-                >
-                  info@solyrix.in
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        {/* Bottom Section */}
-        <hr className="my-8 border-gray-700" />
-        <div className="sm:flex sm:items-center sm:justify-between">
-          <span className="text-sm text-gray-400">
-            © 2025 Solyrix. All rights reserved.
-          </span>
-          <div className="flex flex-wrap gap-6 mt-4 sm:mt-0">
-            <Link
-              href="/privacy"
-              className="text-sm text-gray-400 hover:text-white transition-colors"
-            >
-              Privacy Policy
-            </Link>
-            <Link
-              href="/terms"
-              className="text-sm text-gray-400 hover:text-white transition-colors"
-            >
-              Terms of Service
-            </Link>
+            {/* Column 3 */}
+            <div className="flex flex-col gap-4">
+              <h4 className="font-semibold text-brand-navy dark:text-white text-sm">Legal</h4>
+              <ul className="flex flex-col gap-3 text-sm text-brand-navy/60 dark:text-brand-cream/60">
+                <li><Link href="/privacy" className="hover:text-brand-navy dark:hover:text-white transition-colors">Privacy Policy</Link></li>
+                <li><Link href="/terms" className="hover:text-brand-navy dark:hover:text-white transition-colors">Terms of Service</Link></li>
+                <li><Link href="#" className="hover:text-brand-navy dark:hover:text-white transition-colors">Refund Policy</Link></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
+
+      {/* Large Watermark Text */}
+      <div className="w-full flex justify-center items-end pointer-events-none select-none overflow-hidden leading-none pb-10">
+        <h1 className="text-[15vw] md:text-[20vw] font-bold text-brand-navy opacity-[0.03] tracking-tighter whitespace-nowrap">
+          SOLYRIX
+        </h1>
+      </div>
+
+      {/* Optional: Glass-like overlay on the text if strictly requested, but opacity usually handles 'fade' */}
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-brand-cream from-10% to-transparent pointer-events-none" />
     </footer>
   );
 }

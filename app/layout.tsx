@@ -3,6 +3,8 @@ import { Nunito } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next"
 
+import DotGrid from "@/components/ui/DotGrid/DotGrid";
+
 const nunito = Nunito({
   variable: "--font-nunito",
   subsets: ["latin"],
@@ -21,8 +23,17 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${nunito.className} antialiased`}
+        className={`${nunito.className} antialiased bg-transparent`}
       >
+        <div className="bg-background text-foreground" style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", zIndex: -1 }}>
+          <DotGrid
+            baseColor="#d4d4d8"
+            activeColor="#5271FF"
+            dotSize={4}
+            gap={24}
+            shockRadius={100}
+          />
+        </div>
         {children}
         <Analytics />
       </body>
