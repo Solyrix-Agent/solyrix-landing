@@ -80,65 +80,54 @@ export default function ContactPage() {
             <Navbar />
             {/* Enhanced background and padding */}
             <div className="min-h-screen bg-transparent py-32 px-4 sm:px-6 lg:px-8">
-                <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start pt-10">
+                <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start pt-10">
 
                     {/* Left Side: Context & Info */}
-                    <div className="text-foreground animate-in fade-in slide-in-from-left-12 duration-700">
-                        <span className="inline-block py-1 px-3 rounded-full bg-brand-blue/10 text-brand-blue text-sm font-semibold mb-4 border border-brand-blue/20">
+                    <div className="text-foreground animate-in fade-in slide-in-from-left-12 duration-700 pt-8">
+                        <span className="inline-block py-1.5 px-4 rounded-full bg-blue-500/10 text-blue-400 text-sm font-medium mb-6 border border-blue-500/20 backdrop-blur-md">
                             Get in Touch
                         </span>
-                        <h1 className="text-4xl lg:text-5xl font-bold tracking-tight text-brand-navy dark:text-white mb-6">Let&apos;s talk about the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">future.</span></h1>
-                        <p className="text-lg text-brand-navy/60 leading-relaxed mb-10">
+                        <h1 className="text-5xl lg:text-7xl font-bold tracking-tighter text-brand-navy dark:text-white mb-6">Let&apos;s talk about the <span className="bg-gradient-to-r from-blue-400 to-indigo-200 bg-clip-text text-transparent">future.</span></h1>
+                        <p className="text-xl text-brand-navy/60 dark:text-slate-400 leading-relaxed mb-12 max-w-lg font-light">
                             We&apos;re here to help you build the autonomous future. Whether you have a question about features, pricing, or enterprise solutions, our team is ready to answer.
                         </p>
-                        <div className="mt-8 space-y-6">
-                            <div className="flex items-start gap-4 group">
-                                <div className="p-3 rounded-2xl bg-white shadow-sm border border-brand-tan/20 text-brand-blue group-hover:scale-110 transition-transform duration-300">
-                                    <CheckCircle2 className="w-5 h-5" />
+
+                        <div className="space-y-8">
+                            {[
+                                { title: 'Product Demos', desc: 'Get a personalised walkthrough of our platform.' },
+                                { title: 'Expert Support', desc: 'Our AI agents support team is available 24/7.' },
+                                { title: 'Enterprise Solutions', desc: 'Custom deployments for large organizations.' }
+                            ].map((item, i) => (
+                                <div key={i} className="flex items-start gap-5 group">
+                                    <div className="p-3 rounded-2xl bg-white/5 border border-white/10 text-blue-400 group-hover:scale-110 group-hover:bg-blue-500/20 group-hover:border-blue-500/30 transition-all duration-300 shadow-lg shadow-blue-900/5">
+                                        <CheckCircle2 className="w-5 h-5" />
+                                    </div>
+                                    <div>
+                                        <h3 className="font-semibold text-brand-navy dark:text-white text-lg">{item.title}</h3>
+                                        <p className="text-brand-navy/60 dark:text-slate-400">{item.desc}</p>
+                                    </div>
                                 </div>
-                                <div>
-                                    <h3 className="font-bold text-brand-navy">Product Demos</h3>
-                                    <p className="text-sm text-brand-navy/60">Get a personalised walkthrough of our platform.</p>
-                                </div>
-                            </div>
-                            <div className="flex items-start gap-4 group">
-                                <div className="p-3 rounded-2xl bg-white shadow-sm border border-brand-tan/20 text-brand-blue group-hover:scale-110 transition-transform duration-300">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                <div>
-                                    <h3 className="font-bold text-brand-navy">Expert Support</h3>
-                                    <p className="text-sm text-brand-navy/60">Our AI agents support team is available 24/7.</p>
-                                </div>
-                            </div>
-                            <div className="flex items-start gap-4 group">
-                                <div className="p-3 rounded-2xl bg-white shadow-sm border border-brand-tan/20 text-brand-blue group-hover:scale-110 transition-transform duration-300">
-                                    <CheckCircle2 className="w-5 h-5" />
-                                </div>
-                                <div>
-                                    <h3 className="font-bold text-brand-navy">Enterprise Solutions</h3>
-                                    <p className="text-sm text-brand-navy/60">Custom deployments for large organizations.</p>
-                                </div>
-                            </div>
+                            ))}
                         </div>
                     </div>
 
                     {/* Right Side: Contact Form Card */}
-                    <div>
-                        <Card className="animate-in fade-in slide-in-from-right-12 duration-700 bg-white/80 backdrop-blur-md shadow-2xl shadow-brand-navy/10 border-brand-tan/20 rounded-3xl overflow-hidden">
-                            <CardHeader className="bg-brand-cream/30 border-b border-brand-tan/10 p-8">
-                                <CardTitle className="text-2xl font-bold text-brand-navy">Send us a Message</CardTitle>
-                                <CardDescription className="text-brand-navy/60">
+                    <div className="relative">
+                        <Card className="animate-in fade-in slide-in-from-right-12 duration-700 bg-white/40 dark:bg-[#0f172a]/40 backdrop-blur-md border border-brand-tan/10 dark:border-white/5 shadow-xl shadow-brand-navy/5 dark:shadow-black/20 rounded-[2rem] overflow-hidden">
+                            <CardHeader className="bg-transparent border-b border-brand-tan/5 dark:border-white/5 p-8 sm:p-10">
+                                <CardTitle className="text-3xl font-bold text-brand-navy dark:text-white tracking-tight">Send us a Message</CardTitle>
+                                <CardDescription className="text-brand-navy/60 dark:text-slate-400 text-base mt-2 font-serif">
                                     Please provide your details and we&apos;ll reach out to you shortly.
                                 </CardDescription>
                             </CardHeader>
-                            <CardContent className="p-8">
-                                <form onSubmit={handleSubmit} className="space-y-5">
+                            <CardContent className="p-8 sm:p-10">
+                                <form onSubmit={handleSubmit} className="space-y-6 font-serif">
 
                                     {/* Name Field */}
-                                    <div className="space-y-2">
-                                        <Label htmlFor="name" className="text-brand-navy font-medium">Full Name</Label>
-                                        <div className="relative">
-                                            <User className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40" />
+                                    <div className="space-y-2.5">
+                                        <Label htmlFor="name" className="text-brand-navy/80 dark:text-slate-200 font-medium ml-1">Full Name</Label>
+                                        <div className="relative group">
+                                            <User className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40 dark:text-slate-400 group-focus-within:text-brand-blue transition-colors" />
                                             <Input
                                                 id="name"
                                                 name="name"
@@ -147,16 +136,16 @@ export default function ContactPage() {
                                                 value={formData.name}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all focus:scale-[1.01] pl-10 border-brand-tan/20 bg-white/50 focus:bg-white focus:border-brand-blue/50 h-11 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
                                             />
                                         </div>
                                     </div>
 
                                     {/* Email Field */}
-                                    <div className="space-y-2">
-                                        <Label htmlFor="email" className="text-brand-navy font-medium">Email Address</Label>
-                                        <div className="relative">
-                                            <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40" />
+                                    <div className="space-y-2.5">
+                                        <Label htmlFor="email" className="text-brand-navy/80 dark:text-slate-200 font-medium ml-1">Email Address</Label>
+                                        <div className="relative group">
+                                            <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40 dark:text-slate-400 group-focus-within:text-brand-blue transition-colors" />
                                             <Input
                                                 id="email"
                                                 name="email"
@@ -165,16 +154,16 @@ export default function ContactPage() {
                                                 value={formData.email}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all focus:scale-[1.01] pl-10 border-brand-tan/20 bg-white/50 focus:bg-white focus:border-brand-blue/50 h-11 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
                                             />
                                         </div>
                                     </div>
 
                                     {/* Mobile Field */}
-                                    <div className="space-y-2">
-                                        <Label htmlFor="mobile" className="text-brand-navy font-medium">Mobile Number</Label>
-                                        <div className="relative">
-                                            <Phone className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40" />
+                                    <div className="space-y-2.5">
+                                        <Label htmlFor="mobile" className="text-brand-navy/80 dark:text-slate-200 font-medium ml-1">Mobile Number</Label>
+                                        <div className="relative group">
+                                            <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40 dark:text-slate-400 group-focus-within:text-brand-blue transition-colors" />
                                             <Input
                                                 id="mobile"
                                                 name="mobile"
@@ -183,16 +172,16 @@ export default function ContactPage() {
                                                 value={formData.mobile}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all focus:scale-[1.01] pl-10 border-brand-tan/20 bg-white/50 focus:bg-white focus:border-brand-blue/50 h-11 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
                                             />
                                         </div>
                                     </div>
 
                                     {/* Company Name Field */}
-                                    <div className="space-y-2">
-                                        <Label htmlFor="companyName" className="text-brand-navy font-medium">Company Name</Label>
-                                        <div className="relative">
-                                            <Building2 className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40" />
+                                    <div className="space-y-2.5">
+                                        <Label htmlFor="companyName" className="text-brand-navy/80 dark:text-slate-200 font-medium ml-1">Company Name</Label>
+                                        <div className="relative group">
+                                            <Building2 className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-navy/40 dark:text-slate-400 group-focus-within:text-brand-blue transition-colors" />
                                             <Input
                                                 id="companyName"
                                                 name="companyName"
@@ -201,7 +190,7 @@ export default function ContactPage() {
                                                 value={formData.companyName}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all focus:scale-[1.01] pl-10 border-brand-tan/20 bg-white/50 focus:bg-white focus:border-brand-blue/50 h-11 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
                                             />
                                         </div>
                                     </div>
@@ -209,9 +198,9 @@ export default function ContactPage() {
                                     {/* Status Message */}
                                     {message && (
                                         <div
-                                            className={`flex items-center gap-3 p-4 rounded-xl border animate-in fade-in slide-in-from-top-2 duration-300 ${status === 'success'
-                                                ? 'bg-green-50 border-green-200 text-green-800'
-                                                : 'bg-red-50 border-red-200 text-red-800'
+                                            className={`flex items-center gap-3 p-4 rounded-xl border animate-in fade-in slide-in-from-top-2 duration-300 backdrop-blur-md ${status === 'success'
+                                                ? 'bg-green-500/10 border-green-500/20 text-green-700 dark:text-green-300'
+                                                : 'bg-red-500/10 border-red-500/20 text-red-700 dark:text-red-300'
                                                 }`}
                                         >
                                             {status === 'success' ? (
@@ -227,17 +216,17 @@ export default function ContactPage() {
                                     <Button
                                         type="submit"
                                         disabled={status === 'loading'}
-                                        className="w-full text-base font-semibold transition-all active:scale-95 bg-gradient-to-br from-gray-900 via-[#001A8F] to-black hover:opacity-90 text-white rounded-full h-12 shadow-lg shadow-brand-navy/20"
+                                        className="w-full text-base font-semibold transition-all hover:scale-[1.01] active:scale-[0.99] bg-brand-navy dark:bg-brand-blue text-white hover:bg-brand-blue dark:hover:bg-blue-600 rounded-xl h-14 shadow-lg shadow-brand-navy/10 dark:shadow-black/30"
                                         size="lg"
                                     >
                                         {status === 'loading' ? (
                                             <>
-                                                <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                                                <Loader2 className="mr-2 h-5 w-5 animate-spin" />
                                                 Sending...
                                             </>
                                         ) : (
                                             <>
-                                                <Send className="mr-2 h-4 w-4" />
+                                                <Send className="mr-2 h-5 w-5" />
                                                 Send Message
                                             </>
                                         )}
@@ -247,14 +236,14 @@ export default function ContactPage() {
                         </Card>
 
                         {/* Additional Info */}
-                        <div className="mt-6 text-center text-sm text-brand-navy/40 animate-in fade-in duration-1000 delay-300">
+                        <div className="mt-8 text-center text-sm text-brand-navy/60 dark:text-slate-500 animate-in fade-in duration-1000 delay-300">
                             <p>
                                 By submitting this form, you agree to our{' '}
-                                <a href="/privacy" className="text-brand-blue hover:underline">
+                                <a href="/privacy" className="text-blue-400 hover:text-blue-300 hover:underline transition-colors">
                                     Privacy Policy
                                 </a>{' '}
                                 and{' '}
-                                <a href="/terms" className="text-brand-blue hover:underline">
+                                <a href="/terms" className="text-blue-400 hover:text-blue-300 hover:underline transition-colors">
                                     Terms of Service
                                 </a>
                                 .

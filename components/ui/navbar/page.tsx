@@ -37,7 +37,7 @@ export default function Navbar() {
                             alt="Solyrix"
                             width={120}
                             height={40}
-                            className="h-8 w-auto object-contain dark:brightness-200 dark:invert"
+                            className="h-8 w-auto object-contain"
                             priority
                         />
                     </Link>

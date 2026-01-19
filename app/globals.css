@@ -207,6 +207,7 @@
   h5,
   h6 {
     @apply tracking-tight;
+    font-family: var(--font-nunito);
   }
 
   p {

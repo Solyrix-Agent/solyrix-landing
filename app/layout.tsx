@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { Nunito } from "next/font/google";
+import { Nunito, Merriweather } from "next/font/google";
 import "./globals.css";
 
 import { ThemeProvider } from "@/components/theme-provider";
@@ -8,6 +8,12 @@ import DotGrid from "@/components/ui/DotGrid/DotGrid";
 
 const nunito = Nunito({
   variable: "--font-nunito",
+  subsets: ["latin"],
+});
+
+const merriweather = Merriweather({
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
   subsets: ["latin"],
 });
 
@@ -43,7 +49,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${nunito.className} antialiased bg-transparent`}
+        className={`${merriweather.className} ${nunito.variable} antialiased bg-transparent`}
       >
         <ThemeProvider>
           <div className="bg-background text-foreground transition-colors duration-300" style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", zIndex: -1 }}>

@@ -15,7 +15,7 @@ export default function Footer() {
                 alt="Solyrix Logo"
                 width={100}
                 height={32}
-                className="h-8 w-auto object-contain dark:brightness-200 dark:invert"
+                className="h-8 w-auto object-contain"
               />
             </Link>
 
@@ -62,9 +62,19 @@ export default function Footer() {
 
       {/* Large Watermark Text */}
       <div className="w-full flex justify-center items-end pointer-events-none select-none overflow-hidden leading-none pb-10">
-        <h1 className="text-[15vw] md:text-[20vw] font-bold text-brand-navy dark:text-brand-blue opacity-[0.03] dark:opacity-[0.08] tracking-tighter whitespace-nowrap">
-          SOLYRIX
-        </h1>
+        <div
+          className="w-[90%] md:w-[80%] aspect-[3/1] bg-gradient-to-b from-brand-navy/10 to-transparent dark:from-brand-blue/20 dark:to-transparent backdrop-blur-sm"
+          style={{
+            maskImage: 'url(/logo.svg)',
+            maskRepeat: 'no-repeat',
+            maskPosition: 'center',
+            maskSize: 'contain',
+            WebkitMaskImage: 'url(/logo.svg)',
+            WebkitMaskRepeat: 'no-repeat',
+            WebkitMaskPosition: 'center',
+            WebkitMaskSize: 'contain'
+          }}
+        />
       </div>
 
       {/* Gradient fade overlay */}

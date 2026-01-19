@@ -22,10 +22,13 @@ export default function About() {
             {leaders.map((leader, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-white/80 via-brand-cream/60 to-brand-tan/40 backdrop-blur-sm rounded-3xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-brand-tan/20 group hover:-translate-y-1"
+                className="bg-gradient-to-br from-[#020410] via-[#0f172a] to-[#1e3a8a] backdrop-blur-xl rounded-3xl p-6 shadow-2xl shadow-blue-900/20 hover:shadow-blue-500/10 transition-all duration-300 border border-white/10 group hover:-translate-y-1 relative overflow-hidden"
               >
-                <div className="text-center flex flex-col flex-1 h-full">
-                  <div className="w-28 h-28 mx-auto mb-6 rounded-full p-1 bg-gradient-to-br from-brand-cream to-brand-tan flex items-center justify-center overflow-hidden">
+                {/* Metallic Gloss Reflection */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+
+                <div className="text-center flex flex-col flex-1 h-full relative z-10">
+                  <div className="w-28 h-28 mx-auto mb-6 rounded-full p-1 bg-gradient-to-br from-white/10 to-white/5 border border-white/10 flex items-center justify-center overflow-hidden shadow-inner">
                     <div className="w-full h-full rounded-full overflow-hidden relative">
                       <Image
                         src={leader.image}
@@ -35,24 +38,24 @@ export default function About() {
                       />
                     </div>
                   </div>
-                  <h3 className="text-xl font-bold text-brand-navy mb-1">
+                  <h3 className="text-xl font-bold text-white mb-1 tracking-tight">
                     {leader.name}
                   </h3>
-                  <p className="text-brand-blue font-medium mb-4 text-sm uppercase tracking-wide">
+                  <p className="text-blue-400 font-medium mb-4 text-sm uppercase tracking-wider">
                     {leader.role}
                   </p>
-                  <p className="text-brand-navy/70 text-sm leading-relaxed mb-6 flex-1">
+                  <p className="text-slate-300 text-sm leading-relaxed mb-6 flex-1 font-light">
                     {leader.bio}
                   </p>
-                  <div className="mt-auto pt-4 border-t border-brand-tan/10">
+                  <div className="mt-auto pt-4 border-t border-white/10">
                     <a
                       href={leader.linkedin}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center w-10 h-10 bg-brand-navy text-white rounded-full hover:bg-brand-blue transition-colors shadow-md"
+                      className="inline-flex items-center justify-center w-10 h-10 bg-white/5 text-white rounded-full hover:bg-brand-blue hover:text-white transition-all shadow-md ring-1 ring-white/10 hover:ring-brand-blue"
                       aria-label={`${leader.name} LinkedIn profile`}
                     >
-                      <Linkedin className="w-5 h-5" />
+                      <Linkedin className="w-4 h-4" />
                     </a>
                   </div>
                 </div>

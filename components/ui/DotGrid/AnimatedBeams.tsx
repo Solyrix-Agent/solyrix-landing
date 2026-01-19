@@ -4,7 +4,7 @@ import './AnimatedBeams.css';
 
 // Theme-aware colors
 const getThemeColors = (isDark: boolean) => ({
-  gridLineColor: isDark ? 'rgba(82, 113, 255, 0.08)' : 'rgba(180, 180, 180, 0.12)',
+  gridLineColor: 'transparent',
   beamColor: isDark ? 'rgba(82, 113, 255, 0.9)' : 'rgba(82, 113, 255, 0.8)',
   focalPointColor: isDark ? 'rgba(82, 113, 255, 0.2)' : 'rgba(100, 100, 100, 0.15)',
 });
@@ -29,11 +29,11 @@ const AnimatedBeams: React.FC<AnimatedBeamsProps> = ({
       setIsDark(document.documentElement.classList.contains('dark'));
     };
     checkTheme();
-    
+
     // Observe class changes on html element
     const observer = new MutationObserver(checkTheme);
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
-    
+
     return () => observer.disconnect();
   }, []);
 
@@ -45,7 +45,7 @@ const AnimatedBeams: React.FC<AnimatedBeamsProps> = ({
   const ABSORB_FADE_TIME = 0.8;    // Time for beam to fade into focal point
   const PAUSE_AFTER_ABSORB = 1.0;  // Pause at focal point after absorption
   const PHASE_DURATION = BEAM_TRAVEL_TIME + ABSORB_FADE_TIME + PAUSE_AFTER_ABSORB; // ~4.3s per phase
-  
+
   useEffect(() => {
     const updateDimensions = () => {
       if (containerRef.current) {
