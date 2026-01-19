@@ -18,8 +18,46 @@ const merriweather = Merriweather({
 });
 
 export const metadata: Metadata = {
-  title: "Solyrix",
-  description: "Solyrix - AI-Powered SaaS Solutions for Modern Businesses",
+  title: {
+    default: "Solyrix",
+    template: "%s | Solyrix",
+  },
+  description: "Solyrix — AI-Powered SaaS solutions for modern businesses. Improve workflows with AI-driven automation, omnichannel communications, and analytics.",
+  keywords: ["AI", "SaaS", "automation", "omnichannel", "analytics", "fintech", "solyrix"],
+  authors: [{ name: "Solyrix", url: "https://solyrix.in" }],
+  creator: "Solyrix",
+  openGraph: {
+    title: "Solyrix — AI-Powered SaaS Solutions",
+    description: "AI-driven automation and omnichannel platform for modern businesses.",
+    url: "https://solyrix.in",
+    siteName: "Solyrix",
+    images: [
+      {
+        url: "https://solyrix.in/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Solyrix logo",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solyrix — AI-Powered SaaS Solutions",
+    description: "AI-driven automation and omnichannel platform for modern businesses.",
+    images: ["https://solyrix.in/logo.png"],
+  },
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "white" },
+    { media: "(prefers-color-scheme: dark)", color: "#000000" },
+  ],
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
+  manifest: "/manifest.json",
 };
 
 export default function RootLayout({
@@ -45,6 +83,26 @@ export default function RootLayout({
                 } catch (e) {}
               })();
             `,
+          }}
+        />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "Solyrix",
+              "url": "https://solyrix.in",
+              "logo": "https://solyrix.in/logo.png",
+              "contactPoint": [
+                {
+                  "@type": "ContactPoint",
+                  "email": "info@solyrix.in",
+                  "contactType": "customer service"
+                }
+              ]
+            }),
           }}
         />
       </head>

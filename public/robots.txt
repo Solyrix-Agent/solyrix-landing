@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solyrix.in/sitemap.xml
+Host: https://solyrix.in

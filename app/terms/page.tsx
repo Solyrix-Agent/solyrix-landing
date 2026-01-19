@@ -12,6 +12,17 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Introduction</h2>
                             <p className="text-gray-600 mb-4">
+export const metadata = {
+  title: "Terms and Conditions — Solyrix",
+  description: "These Terms and Conditions govern your use of the Solyrix application and services.",
+  openGraph: {
+    title: "Terms and Conditions — Solyrix",
+    description: "These Terms and Conditions govern your use of the Solyrix application and services.",
+    url: "https://solyrix.in/terms",
+    images: ["https://solyrix.in/logo.png"],
+  },
+};
+
                                 These Terms and Conditions (“Terms”) govern your use of the software application (“Application”) developed by Solyrix (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix. By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, you must not use the Application.
                             </p>
                             <p className="text-gray-600">

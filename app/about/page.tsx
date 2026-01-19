@@ -1,8 +1,19 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { Linkedin } from "lucide-react";
 import Navbar from "@/components/ui/navbar/page";
 import Footer from "@/components/ui/footer/page";
 
+export const metadata: Metadata = {
+  title: "About Us — Solyrix",
+  description: "Meet the Solyrix team and learn about our mission to build autonomous AI-driven business solutions.",
+  openGraph: {
+    title: "About — Solyrix",
+    description: "Meet the Solyrix team and learn about our mission.",
+    url: "https://solyrix.in/about",
+    images: ["https://solyrix.in/logo.png"],
+  },
+};
 
 export default function About() {
   return (

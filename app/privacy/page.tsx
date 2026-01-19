@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import Footer from "@/components/ui/footer/page";
 import Navbar from "@/components/ui/navbar/page";
 
+export const metadata: Metadata = {
+  title: "Privacy Policy — Solyrix",
+  description: "Solyrix Privacy Policy — how we collect, use, and protect personal data.",
+  openGraph: {
+    title: "Privacy Policy — Solyrix",
+    description: "Solyrix Privacy Policy — how we collect, use, and protect personal data.",
+    url: "https://solyrix.in/privacy",
+    images: ["https://solyrix.in/logo.png"],
+  },
+};
 export default function PrivacyPage() {
     return (
         <>

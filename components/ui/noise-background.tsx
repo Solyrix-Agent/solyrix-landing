@@ -218,7 +218,7 @@ export const NoiseBackground = ({
             {/* Static Noise Pattern */}
             <div className="pointer-events-none absolute inset-0 overflow-hidden">
                 <Image
-                    src="https://assets.aceternity.com/noise.webp"
+                    src="/noise.webp"
                     alt=""
                     fill
                     className="h-full w-full object-cover opacity-[var(--noise-opacity)]"

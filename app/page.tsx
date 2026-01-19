@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Analytics from "@/components/ui/analytics/page"
 import CTA from "@/components/ui/cta/page"
 import Footer from "@/components/ui/footer/page"
@@ -9,6 +10,16 @@ import InfiniteTestimonials from "@/components/ui/testimonials/page"
 
 import TrustedBy from "@/components/ui/trusted-by/page"
 
+export const metadata: Metadata = {
+  title: "AI-Powered SaaS Solutions for Businesses",
+  description: "Solyrix — AI-driven automation and omnichannel platform to grow your business.",
+  openGraph: {
+    title: "Solyrix — AI-Powered SaaS Solutions",
+    description: "AI-driven automation and omnichannel platform to grow your business.",
+    url: "https://solyrix.in",
+    images: ["https://solyrix.in/logo.png"],
+  },
+};
 export default function Home() {
   return (
     <>

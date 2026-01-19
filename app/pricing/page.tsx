@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/ui/navbar/page";
 import Footer from "@/components/ui/footer/page";
 
+export const metadata: Metadata = {
+  title: "Pricing — Solyrix",
+  description: "Simple, transparent pricing for Solyrix products and enterprise solutions.",
+  openGraph: {
+    title: "Pricing — Solyrix",
+    description: "Simple, transparent pricing for Solyrix products and enterprise solutions.",
+    url: "https://solyrix.in/pricing",
+    images: ["https://solyrix.in/logo.png"],
+  },
+};
 export default function Pricing() {
     return (
         <>
