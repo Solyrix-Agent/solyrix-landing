@@ -57,7 +57,7 @@ export default function TrustedBy() {
                     {[...logos, ...logos, ...logos, ...logos].map((logo, index) => (
                         <div
                             key={index}
-                            className="relative w-32 h-12 md:w-40 md:h-16 flex items-center justify-center opacity-60 hover:opacity-100 transition-opacity grayscale hover:grayscale-0 dark:invert dark:brightness-200 dark:hover:invert-0 dark:hover:brightness-100 duration-300 group"
+                            className="relative w-32 h-12 md:w-40 md:h-16 flex items-center justify-center opacity-70 hover:opacity-100 transition-opacity duration-300 group"
                         >
                             <img
                                 src={logo.img}
