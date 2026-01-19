@@ -10,13 +10,13 @@ if (typeof window !== 'undefined') {
 }
 
 // Throttle function for performance
-const throttle = (func: (...args: any[]) => void, limit: number) => {
+const throttle = (func: (e: MouseEvent) => void, limit: number) => {
     let lastCall = 0;
-    return function (this: any, ...args: any[]) {
+    return function (this: unknown, e: MouseEvent) {
         const now = performance.now();
         if (now - lastCall >= limit) {
             lastCall = now;
-            func.apply(this, args);
+            func.call(this, e);
         }
     };
 };
@@ -170,7 +170,9 @@ const DotGrid: React.FC<DotGridProps> = ({
                 ctx.save();
                 ctx.translate(ox, oy);
                 ctx.fillStyle = style;
-                ctx.fill(circlePath as any); // Typescript kludge for Path2D in some envs
+                if (circlePath) {
+                    ctx.fill(circlePath);
+                }
                 ctx.restore();
             }
 

@@ -1,7 +1,7 @@
 "use client";
 
-import { cn } from "@/lib/utils";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
+import Image from "next/image";
 
 const testimonials = [
     {
@@ -104,7 +104,7 @@ const VerticalColumn = ({ items, duration, reverse = false }: { items: typeof te
                     <div className="flex items-center gap-4 mb-6">
                         <div className="h-10 w-10 rounded-full bg-gray-100 dark:bg-white/10 overflow-hidden relative">
                             {/* Placeholder avatar */}
-                            <img src={item.img} alt={item.name} className="h-full w-full object-cover grayscale opacity-80" />
+                            <Image src={item.img} alt={item.name} fill className="h-full w-full object-cover grayscale opacity-80" />
                         </div>
                         <div>
                             <h4 className="font-semibold text-brand-navy dark:text-white text-sm">{item.name}</h4>

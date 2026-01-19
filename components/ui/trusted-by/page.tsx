@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 const logos = [
@@ -59,9 +60,10 @@ export default function TrustedBy() {
                             key={index}
                             className="relative w-32 h-12 md:w-40 md:h-16 flex items-center justify-center opacity-70 hover:opacity-100 transition-opacity duration-300 group"
                         >
-                            <img
+                            <Image
                                 src={logo.img}
                                 alt={logo.name}
+                                fill
                                 className="w-full h-full object-contain"
                             />
                         </div>
