@@ -87,7 +87,7 @@ export default function ContactPage() {
                         <span className="inline-block py-1.5 px-4 rounded-full bg-blue-500/10 text-blue-400 text-sm font-medium mb-6 border border-blue-500/20 backdrop-blur-md">
                             Get in Touch
                         </span>
-                        <h1 className="text-5xl lg:text-7xl font-bold tracking-tighter text-brand-navy dark:text-white mb-6">Let&apos;s talk about the <span className="bg-gradient-to-r from-blue-400 to-indigo-200 bg-clip-text text-transparent">future.</span></h1>
+                        <h1 className="text-5xl lg:text-7xl font-bold tracking-tighter text-brand-navy dark:text-white mb-6">Let&apos;s talk about the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">future.</span></h1>
                         <p className="text-xl text-brand-navy/60 dark:text-slate-400 leading-relaxed mb-12 max-w-lg font-light">
                             We&apos;re here to help you build the autonomous future. Whether you have a question about features, pricing, or enterprise solutions, our team is ready to answer.
                         </p>
