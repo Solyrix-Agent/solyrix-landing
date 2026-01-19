@@ -64,15 +64,15 @@ export default function Navbar() {
                             )}
                         </button>
 
-                        <Link
+                        {/* <Link
                             href="/login"
                             className="hidden sm:block px-3 py-1.5 text-sm font-medium text-brand-navy hover:text-brand-blue dark:text-brand-cream dark:hover:text-white transition-colors"
                         >
                             Login
-                        </Link>
+                        </Link> */}
 
                         <Button className="rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:opacity-90 text-white px-5 h-9 shadow-lg shadow-black/20 dark:shadow-brand-blue/20 text-sm transition-opacity hidden sm:flex">
-                            Sign Up
+                            Talk to Sales 
                         </Button>
 
                         {/* Mobile Menu Toggle */}

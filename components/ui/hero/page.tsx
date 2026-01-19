@@ -16,7 +16,10 @@ export default function Hero() {
             New: AI Voice Agents v2.0
           </div>
 
-          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-brand-navy dark:text-white dark:glow-text mb-8 max-w-5xl leading-[1.1]">
+          {/* <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-brand-navy dark:text-white dark:glow-text mb-8 max-w-5xl leading-[1.1]">
+            Meet the Future of Autonomous Communication Systems.
+          </h1> */}
+          <h1 className="text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-b from-brand-navy via-brand-blue to-brand-navy/70 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-500 mb-8">
             Meet the Future of Autonomous Communication Systems.
           </h1>
 
