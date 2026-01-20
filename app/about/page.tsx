@@ -25,7 +25,7 @@ export default function About() {
             <h1 className="text-4xl md:text-5xl font-bold text-brand-navy dark:text-white mb-4">
               Our <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Team</span>
             </h1>
-            <p className="text-lg text-brand-navy/60 max-w-2xl mx-auto">
+            <p className="text-lg text-brand-navy/60 dark:text-slate-300 max-w-2xl mx-auto">
               Meet the minds behind the autonomous future of finance.
             </p>
           </div>

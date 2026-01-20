@@ -88,7 +88,7 @@ export default function ContactPage() {
                             Get in Touch
                         </span>
                         <h1 className="text-5xl lg:text-7xl font-bold tracking-tighter text-brand-navy dark:text-white mb-6">Let&apos;s talk about the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">future.</span></h1>
-                        <p className="text-xl text-brand-navy/60 dark:text-slate-400 leading-relaxed mb-12 max-w-lg font-light">
+                        <p className="text-xl text-brand-navy/60 dark:text-slate-300 leading-relaxed mb-12 max-w-lg font-light">
                             We&apos;re here to help you build the autonomous future. Whether you have a question about features, pricing, or enterprise solutions, our team is ready to answer.
                         </p>
 
@@ -104,7 +104,7 @@ export default function ContactPage() {
                                     </div>
                                     <div>
                                         <h3 className="font-semibold text-brand-navy dark:text-white text-lg">{item.title}</h3>
-                                        <p className="text-brand-navy/60 dark:text-slate-400">{item.desc}</p>
+                                        <p className="text-brand-navy/60 dark:text-slate-300">{item.desc}</p>
                                     </div>
                                 </div>
                             ))}
