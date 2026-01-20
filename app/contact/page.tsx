@@ -1,18 +1,5 @@
 'use client';
 
-import type { Metadata } from 'next';
-
-export const metadata: Metadata = {
-  title: "Contact — Solyrix",
-  description: "Get in touch with Solyrix for demos, support, or enterprise solutions.",
-  openGraph: {
-    title: "Contact — Solyrix",
-    description: "Reach out to Solyrix for demos, sales, or support.",
-    url: "https://solyrix.in/contact",
-    images: ["https://solyrix.in/logo.png"],
-  },
-};
-
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';

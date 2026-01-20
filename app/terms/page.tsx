@@ -1,6 +1,17 @@
 import Footer from "@/components/ui/footer/page";
 import Navbar from "@/components/ui/navbar/page";
 
+export const metadata = {
+    title: "Terms and Conditions — Solyrix",
+    description: "These Terms and Conditions govern your use of the Solyrix application and services.",
+    openGraph: {
+        title: "Terms and Conditions — Solyrix",
+        description: "These Terms and Conditions govern your use of the Solyrix application and services.",
+        url: "https://solyrix.in/terms",
+        images: ["https://solyrix.in/logo.png"],
+    },
+};
+
 export default function TermsPage() {
     return (
         <>
@@ -12,18 +23,7 @@ export default function TermsPage() {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Introduction</h2>
                             <p className="text-gray-600 mb-4">
-export const metadata = {
-  title: "Terms and Conditions — Solyrix",
-  description: "These Terms and Conditions govern your use of the Solyrix application and services.",
-  openGraph: {
-    title: "Terms and Conditions — Solyrix",
-    description: "These Terms and Conditions govern your use of the Solyrix application and services.",
-    url: "https://solyrix.in/terms",
-    images: ["https://solyrix.in/logo.png"],
-  },
-};
-
-                                These Terms and Conditions (“Terms”) govern your use of the software application (“Application”) developed by Solyrix (“we,” “us,” or “our”). The Application may include technology, features, and services designed and operated by Solyrix. By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, you must not use the Application.
+                                These Terms and Conditions (&quot;Terms&quot;) govern your use of the software application (&quot;Application&quot;) developed by Solyrix (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). The Application may include technology, features, and services designed and operated by Solyrix. By downloading, installing, or using the Application, you agree to be bound by these Terms. If you do not agree, you must not use the Application.
                             </p>
                             <p className="text-gray-600">
                                 These Terms form a legally binding agreement between you and Solyrix. Please read them carefully.
@@ -53,7 +53,7 @@ export const metadata = {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">User Accounts</h2>
                             <p className="text-gray-600 mb-4">
-                                In order to use certain features of the Application, you may be required to create an account (“Account”). You agree to: (a) provide accurate, current, and complete information during the registration process; (b) maintain the security of your Account and login credentials; (c) notify us immediately of any unauthorized use of or access to your Account; and (d) use only your Account.
+                                In order to use certain features of the Application, you may be required to create an account (&quot;Account&quot;). You agree to: (a) provide accurate, current, and complete information during the registration process; (b) maintain the security of your Account and login credentials; (c) notify us immediately of any unauthorized use of or access to your Account; and (d) use only your Account.
                             </p>
                             <p className="text-gray-600 mb-4">
                                 You are solely responsible for the activity that occurs on your Account, and for maintaining adequate security and control of any and all IDs, passwords, or other codes that you use to access the Application. You are responsible for all actions taken through your Account, including any fees incurred.
@@ -114,7 +114,7 @@ export const metadata = {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Disclaimers</h2>
                             <p className="text-gray-600 mb-4">
-                                The Application is provided on an “as is” and “as available” basis without warranties of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
+                                The Application is provided on an &quot;as is&quot; and &quot;as available&quot; basis without warranties of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
                             </p>
                             <p className="text-gray-600">
                                 We do not warrant that the Application will be uninterrupted, error-free, or free of viruses or other harmful components. Use of the Application is at your own risk.
@@ -124,7 +124,7 @@ export const metadata = {
                         <section>
                             <h2 className="text-2xl font-semibold text-gray-900 mb-4 border-b-2 border-gray-200 pb-2">Limitation of Liability</h2>
                             <p className="text-gray-600 mb-4">
-                                To the fullest extent permitted by law, Solyrix and its affiliates, officers, directors, employees, and agents will not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from: (a) your access to or use of or inability to access or use the Application; (b) any conduct or content of any third party; or (c) unauthorized access, use, or alteration of your transmissions or content.
+                                To the fullest extent permitted by law, Solyrix and its affiliates, officers, directors, employees, and agents will not liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from: (a) your access to or use of or inability to access or use the Application; (b) any conduct or content of any third party; or (c) unauthorized access, use, or alteration of your transmissions or content.
                             </p>
                             <p className="text-gray-600">
                                 In no event will our aggregate liability exceed the greater of $100 or the amount you paid us in the past 12 months.
@@ -153,7 +153,7 @@ export const metadata = {
                     </div>
                 </div>
             </div>
-            < Footer />
+            <Footer />
         </>
     );
 }
