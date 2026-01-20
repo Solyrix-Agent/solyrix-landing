@@ -16,7 +16,7 @@ export default function Pricing() {
     return (
         <>
             <Navbar />
-            <section className="min-h-screen bg-transparent pt-32 pb-20 px-4">
+            <section className="bg-transparent pt-24 pb-20 px-4">
                 {/* Empty layout container as requested */}
                 <div className="max-w-6xl mx-auto">
                     <div className="text-center mb-16">
