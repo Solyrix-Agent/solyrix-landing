@@ -66,9 +66,7 @@ export default function Analytics() {
                             transition={{ duration: 0.4, delay: 0.1 }}
                             className="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white tracking-tight leading-tight"
                         >
-                            The Complete
-                            <br />
-                            Voice AI OS
+                            The Complete Voice AI OS
                         </motion.h2>
                     </div>
 
