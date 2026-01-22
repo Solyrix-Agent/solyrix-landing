@@ -114,14 +114,14 @@ export default function ContactPage() {
                     {/* Right Side: Contact Form Card */}
                     <div className="relative">
                         <Card className="animate-in fade-in slide-in-from-right-12 duration-700 bg-white/40 dark:bg-[#0f172a]/40 backdrop-blur-md border border-brand-tan/10 dark:border-white/5 shadow-xl shadow-brand-navy/5 dark:shadow-black/20 rounded-[2rem] overflow-hidden">
-                            <CardHeader className="bg-transparent border-b border-brand-tan/5 dark:border-white/5 p-8 sm:p-10">
-                                <CardTitle className="text-3xl font-bold text-brand-navy dark:text-white tracking-tight">Send us a Message</CardTitle>
-                                <CardDescription className="text-brand-navy/60 dark:text-slate-400 text-base mt-2 font-serif">
+                            <CardHeader className="bg-transparent border-b border-brand-tan/15 dark:border-white/5 px-8 pt-8 pb-6 sm:px-10 sm:pt-10 sm:pb-6">
+                                <CardTitle className="text-3xl font-bold text-brand-navy dark:text-white tracking-tight font-heading">Send us a Message</CardTitle>
+                                <CardDescription className="text-brand-navy/60 dark:text-slate-400 text-base mt-2 font-sans">
                                     Please provide your details and we&apos;ll reach out to you shortly.
                                 </CardDescription>
                             </CardHeader>
-                            <CardContent className="p-8 sm:p-10">
-                                <form onSubmit={handleSubmit} className="space-y-6 font-serif">
+                            <CardContent className="px-8 pb-8 pt-6 sm:px-10 sm:pb-10 sm:pt-6">
+                                <form onSubmit={handleSubmit} className="space-y-6 font-sans">
 
                                     {/* Name Field */}
                                     <div className="space-y-2.5">
@@ -136,7 +136,7 @@ export default function ContactPage() {
                                                 value={formData.name}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl font-sans"
                                             />
                                         </div>
                                     </div>
@@ -154,7 +154,7 @@ export default function ContactPage() {
                                                 value={formData.email}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl font-sans"
                                             />
                                         </div>
                                     </div>
@@ -172,7 +172,7 @@ export default function ContactPage() {
                                                 value={formData.mobile}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl font-sans"
                                             />
                                         </div>
                                     </div>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                                                 value={formData.companyName}
                                                 onChange={handleChange}
                                                 required
-                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl"
+                                                className="transition-all pl-11 border-brand-navy/10 dark:border-white/10 bg-white/40 dark:bg-black/20 text-brand-navy dark:text-white placeholder:text-brand-navy/30 dark:placeholder:text-white/20 focus:bg-white dark:focus:bg-black/40 focus:border-brand-blue/30 focus:ring-1 focus:ring-brand-blue/30 h-12 rounded-xl font-sans"
                                             />
                                         </div>
                                     </div>

@@ -18,19 +18,17 @@ export default function Omnichannel() {
           >
             Omnichannel Conversational AI
           </motion.div>
-          
+
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-navy dark:text-white mb-8 tracking-tight leading-tight"
+            className="text-4xl font-bold text-brand-navy dark:text-white mb-8 tracking-tight leading-tight"
           >
-            One Agent for Every
-            <br />
-            Conversation
+            One Agent for Every <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Conversation</span>
           </motion.h2>
-          
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -56,7 +54,7 @@ export default function Omnichannel() {
               transition={{ duration: 0.8, delay: 0.3 }}
               className="w-[550px] h-[550px] rounded-full border border-brand-tan/15 dark:border-brand-blue/12 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
             />
-            
+
             {/* Second ring */}
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
@@ -65,7 +63,7 @@ export default function Omnichannel() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="w-[440px] h-[440px] rounded-full border border-brand-tan/20 dark:border-brand-blue/15 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
             />
-            
+
             {/* Third ring */}
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
@@ -74,7 +72,7 @@ export default function Omnichannel() {
               transition={{ duration: 0.8, delay: 0.5 }}
               className="w-[330px] h-[330px] rounded-full border border-brand-tan/25 dark:border-brand-blue/20 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
             />
-            
+
             {/* Inner ring */}
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
@@ -94,7 +92,7 @@ export default function Omnichannel() {
             className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
           >
             <motion.div
-              animate={{ 
+              animate={{
                 scale: [1, 1.03, 1],
                 boxShadow: [
                   "0 20px 50px rgba(82, 113, 255, 0.25)",
@@ -111,7 +109,7 @@ export default function Omnichannel() {
           </motion.div>
 
           {/* Floating Channel Cards - positioned around the center */}
-          
+
           {/* Chat - Top Left */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -123,7 +121,7 @@ export default function Omnichannel() {
           >
             <ChannelCard name="CHAT" icon={MessageSquare} />
           </motion.div>
-          
+
           {/* SMS - Top Right */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -135,7 +133,7 @@ export default function Omnichannel() {
           >
             <ChannelCard name="SMS" icon={MessageCircle} />
           </motion.div>
-          
+
           {/* Email - Bottom Left */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -147,7 +145,7 @@ export default function Omnichannel() {
           >
             <ChannelCard name="EMAIL" icon={Mail} />
           </motion.div>
-          
+
           {/* WhatsApp - Bottom Right */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
