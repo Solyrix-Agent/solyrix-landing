@@ -16,11 +16,8 @@ export default function Hero() {
             New: AI Voice Agents v2.0
           </div>
 
-          {/* <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-brand-navy dark:text-white dark:glow-text mb-8 max-w-5xl leading-[1.1]">
-            Meet the Future of Autonomous Communication Systems.
-          </h1> */}
-          <h1 className="text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-b from-brand-navy via-brand-blue to-brand-navy/70 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-500 mb-8">
-            Meet the Future of Autonomous Communication Systems.
+          <h1 className="text-4xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-b from-brand-navy via-brand-blue to-brand-navy/70 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-500 mb-8 max-w-screen text-center">
+            Meet the Future of Autonomous Communication System.
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground/80 dark:text-brand-cream/60 max-w-2xl mb-10 leading-relaxed font-light">
@@ -91,7 +88,7 @@ export default function Hero() {
                 </div>
                 <div className="flex gap-3">
                   <div className="w-10 h-10 rounded-full border border-brand-tan/20 dark:border-brand-blue/20 bg-white dark:bg-[#1A1A25] flex items-center justify-center shadow-sm">
-                    <span className="text-brand-navy dark:text-white font-bold text-xs">JD</span>
+                    <span className="text-brand-navy dark:text-white font-bold text-xs">S</span>
                   </div>
                 </div>
               </div>
