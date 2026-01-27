@@ -10,11 +10,11 @@ export default function CTA() {
                     <div className="absolute inset-0 bg-white/5 opacity-0 hover:opacity-100 transition-opacity pointer-events-none mix-blend-overlay"></div>
 
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-brand-cream dark:text-white mb-6">
-                        Ready to signup and join the waitlist?
+                        Ready to join us?
                     </h2>
 
                     <p className="text-lg text-brand-cream/80 dark:text-brand-cream/60 max-w-xl mx-auto mb-10 font-light">
-                        Get instant access to our state of the art project and join the waitlist.
+                        Get instant access to our state of the art project.
                     </p>
 
                     <div className="flex justify-center">
@@ -27,10 +27,10 @@ export default function CTA() {
                             ]}
                         >
                             <Link
-                                href="/signup"
+                                href="/contact"
                                 className="inline-flex items-center justify-center h-full w-full px-10 py-3 rounded-full bg-brand-cream dark:bg-white text-brand-navy shadow-[0px_2px_0px_0px_rgba(255,255,255,0.8)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.1)] transition-all duration-100 active:scale-98 cursor-pointer text-lg font-semibold"
                             >
-                                Join Waitlist
+                                Talk to Sales
                             </Link>
                         </NoiseBackground>
                     </div>

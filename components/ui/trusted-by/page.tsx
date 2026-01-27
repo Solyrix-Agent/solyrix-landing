@@ -64,7 +64,7 @@ export default function TrustedBy() {
                                 src={logo.img}
                                 alt={logo.name}
                                 fill
-                                className="w-full h-full object-contain"
+                                className={`w-full h-full object-contain ${logo.name === "OpenAI" ? "dark:invert" : ""}`}
                             />
                         </div>
                     ))}

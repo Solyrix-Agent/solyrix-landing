@@ -71,9 +71,11 @@ export default function Navbar() {
                             Login
                         </Link> */}
 
-                        <Button className="rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:opacity-90 text-white px-5 h-9 shadow-lg shadow-black/20 dark:shadow-brand-blue/20 text-sm transition-opacity hidden sm:flex">
-                            Talk to Sales 
-                        </Button>
+                        <Link href="/contact">
+                            <Button className="rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:opacity-90 text-white px-5 h-9 shadow-lg shadow-black/20 dark:shadow-brand-blue/20 text-sm transition-opacity hidden sm:flex cursor-pointer">
+                                Talk to Sales
+                            </Button>
+                        </Link>
 
                         {/* Mobile Menu Toggle */}
                         <button

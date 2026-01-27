@@ -12,24 +12,24 @@ import {
 
 const features = [
     {
-        title: "Built for developers",
-        description: "Built for engineers, developers, dreamers, thinkers and doers.",
+        title: "Advanced Call Analytics",
+        description: "We focus on building business not listening call recordings. Our analytics give indepth and overall analysis of every seconds of the conversation.",
         icon: <Terminal className="w-6 h-6" />,
     },
     {
-        title: "Ease of use",
-        description: "It's as easy as using an Apple, and as expensive as buying one.",
-        icon: <Zap className="w-6 h-6" />,
+        title: "24/7 Customer Support",
+        description:
+            "Instant support, anytime. Our agents provide 24/7 coverage with 100% availability, ensuring your business stays open even while you sleep.",
+        icon: <ShieldCheck className="w-6 h-6" />,
     },
     {
-        title: "Pricing like no other",
-        description:
-            "Our prices are best in the market. No cap, no lock, no credit card required.",
-        icon: <DollarSign className="w-6 h-6" />,
+        title: "Feels like Talking to a Human",
+        description: "AI so fluid it feels like human. Switch to adaptive, natural conversations that build trust from the first 'Hello'",
+        icon: <Sliders className="w-6 h-6" />,
     },
     {
         title: "100% Uptime guarantee",
-        description: "We just cannot be taken down by anyone.",
+        description: "Uptime, guaranteed. Experience 100% availability with a system designed to stay up when others go down.",
         icon: <Cloud className="w-6 h-6" />,
     },
     {
@@ -38,19 +38,19 @@ const features = [
         icon: <Share2 className="w-6 h-6" />,
     },
     {
-        title: "24/7 Customer Support",
+        title: "Ease of use",
+        description: "Effortless from day one. Complex technology, simplified for you.",
+        icon: <Zap className="w-6 h-6" />,
+    },
+    {
+        title: "Pricing like no other",
         description:
-            "We are available a 100% of the time. Atleast our AI Agents are.",
-        icon: <ShieldCheck className="w-6 h-6" />,
+            "High-end automation at unbeatable prices, just to get the best value in the industry.",
+        icon: <DollarSign className="w-6 h-6" />,
     },
     {
-        title: "Money back guarantee",
-        description: "If you donot like Solyrix, we will convince you to like us.",
-        icon: <Sliders className="w-6 h-6" />,
-    },
-    {
-        title: "And everything else",
-        description: "I just ran out of copy ideas. Accept my sincere apologies",
+        title: "Use-Case Adaptability",
+        description: "Trained and configurable for sales, support, collections, reminders, and inbound or outbound calls.",
         icon: <Heart className="w-6 h-6" />,
     },
 ];
@@ -61,7 +61,7 @@ export default function Solution() {
             <div className="container mx-auto px-4 max-w-7xl">
                 <div className="text-center max-w-3xl mx-auto mb-16">
                     <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
-                        Packed with <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Thousands</span> of Features
+                        Packed with <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Hundreds</span> of Features
                     </h2>
                     <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60">
                         Everything you need to build and scale your autonomous agentic workflow.

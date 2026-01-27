@@ -26,7 +26,7 @@ export default function About() {
               Our <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Team</span>
             </h1>
             <p className="text-lg text-brand-navy/60 dark:text-slate-300 max-w-2xl mx-auto">
-              Meet the minds behind the autonomous future of finance.
+              Meet the minds empowering the next generation of automation.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -85,28 +85,28 @@ const leaders = [
   {
     name: "Mrinmoy Halder",
     role: "Co-Founder & CEO",
-    bio: "Product + operations outbound system",
+    bio: "Product & Operations Outbound System",
     image: "/mrinmoy.png",
     linkedin: "https://www.linkedin.com/in/unixipher/",
   },
   {
     name: "Deepan Sadhukhan",
     role: "Co-Founder & CTO",
-    bio: "AI + voice infra + platform engineering",
+    bio: "AI, Voice Infra & Platform Engineering",
     image: "/deepan.png",
     linkedin: "https://www.linkedin.com/in/deepan-sadhukhan/",
   },
   {
     name: "Dr Deepsubhra Guha Roy",
     role: "Advisor",
-    bio: "Finance & strategy",
+    bio: "Finance & Strategy",
     image: "/deep.png",
     linkedin: "https://www.linkedin.com/in/deepsubhra-guha-roy-phd-18787a124/",
   },
   {
     name: "Susmita Karmakar",
     role: "Head of Marketing & Branding",
-    bio: "Marketing: brand + performance growth",
+    bio: "Marketing: Brand + Performance Growth",
     image: "/susmita.png",
     linkedin: "https://www.linkedin.com/in/susmita-karmakar-5038b0274/",
   },
@@ -120,7 +120,7 @@ const leaders = [
   {
     name: "Md Farhan Anis",
     role: "Head of Growth",
-    bio: "Partnerships + sales",
+    bio: "Partnerships + Sales",
     image: "/farhan.png",
     linkedin: "https://www.linkedin.com/in/farhananis005/",
   },
