@@ -1,15 +1,10 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { Unbounded, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
 import { ThemeProvider } from "@/components/theme-provider";
 import DotGrid from "@/components/ui/DotGrid/DotGrid";
-
-const unbounded = Unbounded({
-  variable: "--font-unbounded",
-  subsets: ["latin"],
-});
 
 const inter = Inter({
   variable: "--font-inter",
@@ -74,7 +69,7 @@ export default function RootLayout({
               (function() {
                 try {
                   var theme = localStorage.getItem('theme');
-                  if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                  if (theme === 'dark') {
                     document.documentElement.classList.add('dark');
                   } else {
                     document.documentElement.classList.add('light');
@@ -106,7 +101,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.className} ${unbounded.variable} antialiased bg-transparent`}
+        className={`${inter.className} antialiased bg-transparent`}
       >
         <ThemeProvider>
           <div className="bg-background text-foreground transition-colors duration-300" style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", zIndex: -1 }}>

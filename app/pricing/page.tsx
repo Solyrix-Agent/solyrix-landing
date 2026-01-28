@@ -20,10 +20,10 @@ export default function Pricing() {
                 {/* Empty layout container as requested */}
                 <div className="max-w-6xl mx-auto">
                     <div className="text-center mb-16">
-                        <h1 className="text-4xl md:text-5xl font-bold text-brand-navy dark:text-white mb-4">
+                        <h1 className="text-4xl md:text-5xl font-black text-brand-navy dark:text-white mb-4">
                             Simple, transparent <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Pricing</span>
                         </h1>
-                        <p className="text-lg text-brand-navy/60 dark:text-slate-300 max-w-2xl mx-auto">
+                        <p className="text-lg text-brand-navy/60 dark:text-slate-300 max-w-lg mx-auto">
                             Simple, transparent pricing for everyone.
                         </p>
                     </div>

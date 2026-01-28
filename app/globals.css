@@ -3,13 +3,88 @@
 
 
 
+/* Whitney Font Face Definitions */
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneylight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneylightitalic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneybook.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneybookitalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneymedium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneymediumitalic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneysemibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/WhitneySemiboldItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneybold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Whitney';
+  src: url('/whitney-2/whitneybold.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+
+
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
-  --font-heading: var(--font-unbounded);
+  --font-heading: 'Whitney',
+    sans-serif;
 
   /* Brand Colors */
   --color-brand-blue: #5271FF;
@@ -60,8 +135,10 @@
 
   /* Minimalist Shadows */
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.02);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05),
+    0 1px 2px -1px rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05),
+    0 2px 4px -2px rgb(0 0 0 / 0.05);
 
   /* Animation */
   --animate-scroll: scroll var(--animation-duration, 40s) var(--animation-direction, forwards) linear infinite;
@@ -207,7 +284,7 @@
   h5,
   h6 {
     @apply tracking-tight;
-    font-family: var(--font-unbounded);
+    font-family: 'Whitney', sans-serif;
   }
 
   p {

@@ -64,7 +64,7 @@ export default function Analytics() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.4, delay: 0.1 }}
-                            className="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white tracking-tight leading-tight"
+                            className="text-3xl md:text-4xl font-black text-brand-navy dark:text-white tracking-tight leading-tight"
                         >
                             The Complete Voice AI OS
                         </motion.h2>
@@ -105,33 +105,33 @@ export default function Analytics() {
                                         <button
                                             onClick={() => setActiveFeature(feature.id)}
                                             className={`w-full text-left transition-all duration-200 ${isActive
-                                                    ? 'bg-white dark:bg-[#12121A]'
-                                                    : 'hover:bg-white/50 dark:hover:bg-white/5'
+                                                ? 'bg-white dark:bg-[#12121A]'
+                                                : 'hover:bg-white/50 dark:hover:bg-white/5'
                                                 } rounded-lg`}
                                         >
                                             <div className="flex items-start gap-3 px-3 py-2.5 relative">
                                                 {/* Active indicator bar */}
                                                 <div className={`absolute left-0 top-2 bottom-2 w-0.5 rounded-full transition-all duration-200 ${isActive
-                                                        ? 'bg-brand-blue'
-                                                        : 'bg-transparent'
+                                                    ? 'bg-brand-blue'
+                                                    : 'bg-transparent'
                                                     }`} />
 
                                                 {/* Icon */}
                                                 <div className={`flex-shrink-0 w-8 h-8 rounded-lg flex items-center justify-center transition-colors duration-200 ${isActive
-                                                        ? 'bg-brand-blue/10 dark:bg-brand-blue/20'
-                                                        : 'bg-brand-tan/10 dark:bg-white/5'
+                                                    ? 'bg-brand-blue/10 dark:bg-brand-blue/20'
+                                                    : 'bg-brand-tan/10 dark:bg-white/5'
                                                     }`}>
                                                     <Icon className={`w-4 h-4 transition-colors duration-200 ${isActive
-                                                            ? 'text-brand-blue'
-                                                            : 'text-brand-navy/40 dark:text-brand-cream/40'
+                                                        ? 'text-brand-blue'
+                                                        : 'text-brand-navy/40 dark:text-brand-cream/40'
                                                         }`} />
                                                 </div>
 
                                                 {/* Content */}
                                                 <div className="flex-1 min-w-0">
                                                     <h4 className={`font-medium text-sm transition-colors duration-200 ${isActive
-                                                            ? 'text-brand-navy dark:text-white'
-                                                            : 'text-brand-navy/60 dark:text-brand-cream/60'
+                                                        ? 'text-brand-navy dark:text-white'
+                                                        : 'text-brand-navy/60 dark:text-brand-cream/60'
                                                         }`}>
                                                         {feature.title}
                                                     </h4>

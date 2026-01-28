@@ -52,7 +52,7 @@ export default function Navbar() {
                     {/* Right Actions */}
                     <div className="flex items-center gap-3 ml-auto">
                         {/* Theme Toggle */}
-                        <button
+                        {/* <button
                             onClick={toggleTheme}
                             className="p-2 text-brand-navy/60 hover:text-brand-navy dark:text-brand-cream/60 dark:hover:text-brand-cream transition-colors rounded-full hover:bg-brand-tan/10 dark:hover:bg-brand-blue/10 cursor-pointer"
                             aria-label="Toggle Theme"
@@ -62,7 +62,7 @@ export default function Navbar() {
                             ) : (
                                 <Moon className="w-5 h-5 transition-transform hover:-rotate-12" />
                             )}
-                        </button>
+                        </button> */}
 
                         {/* <Link
                             href="/login"

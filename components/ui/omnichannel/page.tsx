@@ -24,7 +24,7 @@ export default function Omnichannel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-4xl font-bold text-brand-navy dark:text-white mb-8 tracking-tight leading-tight"
+            className="text-4xl font-black text-brand-navy dark:text-white mb-8 tracking-tight leading-tight"
           >
             One Agent for Every <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Conversation</span>
           </motion.h2>
@@ -34,7 +34,7 @@ export default function Omnichannel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-2xl mx-auto leading-relaxed"
+            className="text-base md:text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-lg mx-auto leading-relaxed"
           >
             Design, deploy, and manage AI agents across every channel — voice, chat, SMS, and
             more — all from one platform. Solyrix&apos;s conversational AI brings consistency,

@@ -103,10 +103,10 @@ export default function Features() {
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-tan/10 dark:bg-brand-blue/10 border border-brand-tan/20 dark:border-brand-blue/30 text-brand-navy dark:text-brand-cream text-xs font-medium mb-6">
                     END-TO-END SOLUTION
                 </div>
-                <h2 className="text-4xl font-bold text-brand-navy dark:text-white mb-6">
+                <h2 className="text-4xl font-black text-brand-navy dark:text-white mb-6">
                     The Complete <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Voice AI OS</span>
                 </h2>
-                <p className="text-lg md:text-xl text-muted-foreground dark:text-brand-cream/60 max-w-3xl mx-auto">
+                <p className="text-lg md:text-xl text-muted-foreground dark:text-brand-cream/60 max-w-xl mx-auto">
                     Automate, manage, and scale thousands of calls from one unified Voice AI Operating System. With Solyrix, you design, launch, and operate Voice AI Agents end-to-end — with no-code flows, enterprise telephony, and deep analytics.
                 </p>
             </header>
@@ -129,7 +129,7 @@ export default function Features() {
                                 </span>
                             </div>
 
-                            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-brand-navy dark:text-white mb-6">
+                            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-brand-navy dark:text-white mb-6">
                                 {feature.title}
                             </h2>
 
