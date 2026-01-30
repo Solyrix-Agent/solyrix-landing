@@ -64,7 +64,7 @@ export default function Analytics() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.4, delay: 0.1 }}
-                            className="text-3xl md:text-4xl font-black text-brand-navy dark:text-white tracking-tight leading-tight"
+                            className="text-3xl md:text-4xl font-bold text-brand-navy dark:text-white tracking-tight leading-tight"
                         >
                             The Complete Voice AI OS
                         </motion.h2>

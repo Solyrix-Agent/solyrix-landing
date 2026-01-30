@@ -60,7 +60,7 @@ export default function FAQ() {
                             <div className="inline-block px-3 py-1 rounded-md border border-brand-tan/20 dark:border-brand-blue/20 bg-brand-cream/50 dark:bg-white/5 backdrop-blur-sm mb-6">
                                 <span className="text-xs font-semibold tracking-wider text-brand-navy dark:text-white uppercase">FAQ</span>
                             </div>
-                            <h2 className="text-4xl md:text-5xl font-black text-brand-navy dark:text-white leading-[1.1] tracking-tight">
+                            <h2 className="text-4xl md:text-5xl font-bold text-brand-navy dark:text-white leading-[1.1] tracking-tight">
                                 Everything You Need to Know About Solyrix's AI Voice Agents
                             </h2>
                         </div>

@@ -34,10 +34,10 @@ export default function TrustedBy() {
     return (
         <section className="py-20 bg-transparent overflow-hidden">
             <div className="container mx-auto px-4 mb-12 text-center">
-                <h2 className="text-4xl font-black mb-4 text-brand-navy dark:text-white">
+                <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
                     Trusted by the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">best companies</span>
                 </h2>
-                <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-lg mx-auto">
+                <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60">
                     Solyrix Studios is the choice of all the fortune 500 companies.
                 </p>
             </div>

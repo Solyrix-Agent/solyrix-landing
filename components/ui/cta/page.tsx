@@ -9,11 +9,11 @@ export default function CTA() {
                     {/* Subtle grain/noise texture overlay if desired, simulated with opacity */}
                     <div className="absolute inset-0 bg-white/5 opacity-0 hover:opacity-100 transition-opacity pointer-events-none mix-blend-overlay"></div>
 
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-brand-cream dark:text-white mb-6">
+                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-brand-cream dark:text-white mb-6">
                         Ready to join us?
                     </h2>
 
-                    <p className="text-lg text-brand-cream/80 dark:text-brand-cream/60 max-w-md mx-auto mb-10 font-light">
+                    <p className="text-lg text-brand-cream/80 dark:text-brand-cream/60 max-w-xl mx-auto mb-10 font-light">
                         Get instant access to our state of the art project.
                     </p>
 

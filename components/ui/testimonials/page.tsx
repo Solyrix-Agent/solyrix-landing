@@ -64,11 +64,11 @@ export default function InfiniteTestimonials() {
     return (
         <section className="py-24 bg-brand-cream dark:bg-transparent relative overflow-hidden transition-colors duration-300">
             {/* Header Section from Reference */}
-            <div className="text-center max-w-2xl mx-auto mb-20 px-6">
-                <h2 className="text-4xl font-black mb-4 text-brand-navy dark:text-white">
+            <div className="text-center max-w-4xl mx-auto mb-20 px-6">
+                <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
                     Loved by people all over the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">universe</span>
                 </h2>
-                <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-lg mx-auto leading-relaxed">
+                <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-2xl mx-auto leading-relaxed">
                     Solyrix Studios is used by millions of people around the globe. Our APIs have fan bases and people fight for us over twitter.
                 </p>
             </div>

@@ -16,11 +16,11 @@ export default function Hero() {
             New: AI Voice Agents v2.0
           </div>
 
-          <h1 className="text-4xl md:text-7xl font-black bg-clip-text text-transparent bg-gradient-to-b from-brand-navy via-brand-blue to-brand-navy/70 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-500 mb-8 max-w-screen text-center pb-4 leading-tight">
+          <h1 className="text-4xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-b from-brand-navy via-brand-blue to-brand-navy/70 dark:from-neutral-100 dark:via-neutral-200 dark:to-neutral-500 mb-8 max-w-screen text-center">
             Meet the Future of Autonomous Communication System.
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground/80 dark:text-brand-cream/60 max-w-lg mb-10 leading-relaxed font-light">
+          <p className="text-lg md:text-xl text-muted-foreground/80 dark:text-brand-cream/60 max-w-2xl mb-10 leading-relaxed font-light">
             Revolutionize banking and financial services with autonomous AI Agents that deliver unmatched precision in customer engagement.
           </p>
 

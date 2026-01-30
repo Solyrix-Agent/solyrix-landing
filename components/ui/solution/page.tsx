@@ -59,8 +59,8 @@ export default function Solution() {
     return (
         <section className="py-16 md:py-24 bg-transparent relative z-10">
             <div className="container mx-auto px-4 max-w-7xl">
-                <div className="text-center max-w-xl mx-auto mb-16">
-                    <h2 className="text-4xl font-black mb-4 text-brand-navy dark:text-white">
+                <div className="text-center max-w-3xl mx-auto mb-16">
+                    <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
                         Packed with <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">Hundreds</span> of Features
                     </h2>
                     <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60">
