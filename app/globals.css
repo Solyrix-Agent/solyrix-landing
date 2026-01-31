@@ -8,13 +8,14 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
-  --font-heading: var(--font-unbounded);
+  --font-sans: var(--font-whitney);
+  --font-heading: var(--font-whitney);
+  --font-barbra: var(--font-barbra);
 
   /* Brand Colors */
   --color-brand-blue: #5271FF;
   --color-brand-navy: #001A8F;
-  --color-brand-cream: #FAF7E8;
+  --color-brand-cream: #FFFEFA;
   --color-brand-tan: #D4B483;
   --color-brand-green: #06725B;
 
@@ -58,14 +59,25 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 
-  /* Minimalist Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.02);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  /* Minimalist Shadows - REMOVED per user request */
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-md: none;
 
   /* Animation */
   --animate-scroll: scroll var(--animation-duration, 40s) var(--animation-direction, forwards) linear infinite;
   --animate-scroll-vertical: scroll-vertical var(--animation-duration, 40s) var(--animation-direction, forwards) linear infinite;
+  --animate-aurora: aurora 60s linear infinite;
+
+  @keyframes aurora {
+    from {
+      background-position: 50% 50%, 50% 50%;
+    }
+
+    to {
+      background-position: 350% 50%, 350% 50%;
+    }
+  }
 
   @keyframes scroll {
     to {
@@ -85,16 +97,16 @@
   --radius: 0.5rem;
 
   /* Core Colors */
-  --background: #FAF7E8;
+  --background: #FFFEFA;
   /* Cream */
   --foreground: #1A1A1A;
   /* Near Black */
 
   /* UI Components */
-  --card: #FAF7E8;
+  --card: #FFFEFA;
   --card-foreground: #1A1A1A;
 
-  --popover: #FAF7E8;
+  --popover: #FFFEFA;
   --popover-foreground: #1A1A1A;
 
   --primary: #5271FF;
@@ -129,7 +141,7 @@
   --chart-5: #1A1A1A;
 
   /* Sidebar */
-  --sidebar: #FAF7E8;
+  --sidebar: #FFFEFA;
   --sidebar-foreground: #1A1A1A;
   --sidebar-primary: #5271FF;
   --sidebar-primary-foreground: #FFFFFF;
@@ -207,7 +219,7 @@
   h5,
   h6 {
     @apply tracking-tight;
-    font-family: var(--font-unbounded);
+    font-family: var(--font-whitney);
   }
 
   p {
@@ -223,11 +235,11 @@
 }
 
 .dark .glow-blue {
-  box-shadow: 0 0 40px rgba(82, 113, 255, 0.15);
+  box-shadow: none;
 }
 
 .dark .glow-text {
-  text-shadow: 0 0 30px rgba(82, 113, 255, 0.3);
+  text-shadow: none;
 }
 
 /* Smooth theme transitions */

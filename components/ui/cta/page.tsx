@@ -1,40 +1,30 @@
-import { NoiseBackground } from "@/components/ui/noise-background";
 import Link from "next/link";
+import { AuroraBackground } from "@/components/ui/aurora-background";
+import { Button } from "../button";
+import { ArrowRightIcon, ArrowUpRight } from "lucide-react";
 
 export default function CTA() {
     return (
-        <section className="py-24 px-4 bg-transparent relative z-10">
+        <section className="py-24 bg-transparent relative z-10 max-w-6xl mx-auto">
             <div className="container mx-auto">
-                <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-[#12121A] dark:via-brand-blue/30 dark:to-[#0A0A0F] px-6 py-14 text-center shadow-2xl shadow-black/50 dark:shadow-brand-blue/10 border border-transparent dark:border-brand-blue/20">
-                    {/* Subtle grain/noise texture overlay if desired, simulated with opacity */}
-                    <div className="absolute inset-0 bg-white/5 opacity-0 hover:opacity-100 transition-opacity pointer-events-none mix-blend-overlay"></div>
+                <AuroraBackground className="rounded-3xl overflow-hidden px-6 py-14 text-center border border-white/10 dark:border-white/5">
+                    <div className="relative z-10 flex flex-col items-center justify-center w-full h-full">
+                        <h2 className="font-bold tracking-tight text-brand-cream dark:text-white mb-6 text-[28px] sm:text-[36px] lg:text-[48px]">
+                            Managing Over 10K Minutes of Calls Monthly?
+                        </h2>
 
-                    <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-brand-cream dark:text-white mb-6">
-                        Ready to join us?
-                    </h2>
+                        <p className="text-brand-cream/80 dark:text-brand-cream/60 max-w-xl mx-auto mb-10 font-light text-[16px] sm:text-[18px] lg:text-[20px]">
+                           See how Solyrix can cut your costs by 30-40% while boosting agent productivity.
+                        </p>
 
-                    <p className="text-lg text-brand-cream/80 dark:text-brand-cream/60 max-w-xl mx-auto mb-10 font-light">
-                        Get instant access to our state of the art project.
-                    </p>
-
-                    <div className="flex justify-center">
-                        <NoiseBackground
-                            containerClassName="w-fit p-2 rounded-full mx-auto"
-                            gradientColors={[
-                                "rgb(255, 100, 150)",
-                                "rgb(100, 150, 255)",
-                                "rgb(255, 200, 100)",
-                            ]}
-                        >
-                            <Link
-                                href="/contact"
-                                className="inline-flex items-center justify-center h-full w-full px-10 py-3 rounded-full bg-brand-cream dark:bg-white text-brand-navy shadow-[0px_2px_0px_0px_rgba(255,255,255,0.8)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.1)] transition-all duration-100 active:scale-98 cursor-pointer text-lg font-semibold"
-                            >
+                        <div className="flex justify-center">
+                            <Button className="rounded-md bg-white hover:bg-white/90 text-black px-5 h-8 text-sm transition-opacity hidden sm:flex cursor-pointer border border-white/10">
                                 Talk to Sales
-                            </Link>
-                        </NoiseBackground>
+                                <ArrowRightIcon className="w-4 h-4 ml-2" />
+                            </Button>
+                        </div>
                     </div>
-                </div>
+                </AuroraBackground>
             </div>
         </section>
     );

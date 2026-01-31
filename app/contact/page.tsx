@@ -99,7 +99,7 @@ export default function ContactPage() {
                                 { title: 'Enterprise Solutions', desc: 'Custom deployments for large organizations.' }
                             ].map((item, i) => (
                                 <div key={i} className="flex items-start gap-5 group">
-                                    <div className="p-3 rounded-2xl bg-white/5 border border-white/10 text-blue-400 group-hover:scale-110 group-hover:bg-blue-500/20 group-hover:border-blue-500/30 transition-all duration-300 shadow-lg shadow-blue-900/5">
+                                    <div className="p-3 rounded-2xl bg-white/5 border border-white/10 text-blue-400 group-hover:scale-110 group-hover:bg-blue-500/20 group-hover:border-blue-500/30 transition-all duration-300">
                                         <CheckCircle2 className="w-5 h-5" />
                                     </div>
                                     <div>
@@ -113,7 +113,7 @@ export default function ContactPage() {
 
                     {/* Right Side: Contact Form Card */}
                     <div className="relative">
-                        <Card className="animate-in fade-in slide-in-from-right-12 duration-700 bg-white/40 dark:bg-[#0f172a]/40 backdrop-blur-md border border-brand-tan/10 dark:border-white/5 shadow-xl shadow-brand-navy/5 dark:shadow-black/20 rounded-[2rem] overflow-hidden">
+                        <Card className="animate-in fade-in slide-in-from-right-12 duration-700 bg-white/40 dark:bg-[#0f172a]/40 backdrop-blur-md border border-brand-tan/10 dark:border-white/5 rounded-[2rem] overflow-hidden">
                             <CardHeader className="bg-transparent border-b border-brand-tan/15 dark:border-white/5 px-8 pt-8 pb-6 sm:px-10 sm:pt-10 sm:pb-6">
                                 <CardTitle className="text-3xl font-bold text-brand-navy dark:text-white tracking-tight font-heading">Send us a Message</CardTitle>
                                 <CardDescription className="text-brand-navy/60 dark:text-slate-400 text-base mt-2 font-sans">
@@ -216,7 +216,7 @@ export default function ContactPage() {
                                     <Button
                                         type="submit"
                                         disabled={status === 'loading'}
-                                        className="w-full text-base font-semibold transition-all hover:scale-[1.01] active:scale-[0.99] bg-brand-navy dark:bg-brand-blue text-white hover:bg-brand-blue dark:hover:bg-blue-600 rounded-xl h-14 shadow-lg shadow-brand-navy/10 dark:shadow-black/30"
+                                        className="w-full text-base font-semibold transition-all hover:scale-[1.01] active:scale-[0.99] bg-brand-navy dark:bg-brand-blue text-white hover:bg-brand-blue dark:hover:bg-blue-600 rounded-md h-14"
                                         size="lg"
                                     >
                                         {status === 'loading' ? (

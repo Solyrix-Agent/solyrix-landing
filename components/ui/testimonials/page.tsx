@@ -1,117 +1,68 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Image from "next/image";
 
 const testimonials = [
     {
-        quote: "Solyrix's autonomous agents reduced our call center opex by 40% in just two months.",
-        name: "Alex V.",
-        title: "CTO, FinTech Global",
-        img: "/avatars/alex.png",
+        quote: "I used to use Solyrix agents to run my campaigns and whatever leads I got from facebook ads I used to run them through solyrix agents and it was a game changer for me",
+        name: "Rajat Khandelwal",
+        title: "Founder, Fish Dawaai",
     },
     {
-        quote: "The ability to handle complex compliance queries without human intervention is a game changer.",
-        name: "Sarah Chen",
-        title: "VP of Operations, BankCorp",
-        img: "/avatars/sarah.png",
-    },
-    {
-        quote: "Seamless integration with our existing CRM. It just works, right out of the box.",
-        name: "Marcus R.",
-        title: "Product Manager, NeoBank",
-        img: "/avatars/marcus.png",
-    },
-    {
-        quote: "We've seen a 3x increase in debt recovery rates thanks to the empathetic AI collections agent.",
-        name: "Priya Patel",
-        title: "Head of Collections, CreditFlow",
-        img: "/avatars/priya.png",
-    },
-    {
-        quote: "Finally, an AI that understands the nuances of banking regulations contextually.",
-        name: "James Wilson",
-        title: "Compliance Officer, TrustSave",
-        img: "/avatars/james.png",
-    },
-    {
-        quote: "Our customer satisfaction score jumped by 15 points after deploying Solyrix voice agents.",
-        name: "Elena Rodriguez",
-        title: "Director of CX, FutureBank",
-        img: "/avatars/elena.png",
-    },
-    {
-        quote: "The predictive renewals agent has saved us millions in potential churn.",
-        name: "David Kim",
-        title: "CRO, WealthWise",
-        img: "/avatars/david.png",
-    },
-    {
-        quote: "It's like having a thousand expert support staff working 24/7 without fatigue.",
-        name: "Olivia T.",
-        title: "COO, LendFast",
-        img: "/avatars/olivia.png",
-    },
-    {
-        quote: "The speed of setup was incredible. We were live with 50 concurrent agents in under a week.",
-        name: "Tom Baker",
-        title: "IT Manager, SecureInvest",
-        img: "/avatars/tom.png",
+        quote: "I have used their agent, it understand context pretty well. It's became easier for me to handle my customer",
+        name: "Albert",
+        title: "Real Estate Agent",
     }
 ];
 
 export default function InfiniteTestimonials() {
     return (
-        <section className="py-24 bg-brand-cream dark:bg-transparent relative overflow-hidden transition-colors duration-300">
-            {/* Header Section from Reference */}
-            <div className="text-center max-w-4xl mx-auto mb-20 px-6">
-                <h2 className="text-4xl font-bold mb-4 text-brand-navy dark:text-white">
-                    Loved by people all over the <span className="bg-gradient-to-r from-brand-blue to-brand-tan bg-clip-text text-transparent">universe</span>
-                </h2>
-                <p className="text-lg text-brand-navy/60 dark:text-brand-cream/60 max-w-2xl mx-auto leading-relaxed">
-                    Solyrix Studios is used by millions of people around the globe. Our APIs have fan bases and people fight for us over twitter.
-                </p>
-            </div>
+        <div className="pt-6">
+            <section className="py-24 bg-[#FAF7F0] max-w-6xl rounded-3xl mx-auto relative overflow-hidden transition-colors duration-300">
+                {/* Header Section from Reference */}
+                <div className="text-center max-w-4xl mx-auto mb-20 px-6">
+                    <h2 className="font-bold mb-4 text-brand-navy dark:text-white text-[28px] sm:text-[36px] lg:text-[48px]">
+                        Don't take our words for it, see for yourself
+                    </h2>
+                    <p className="text-brand-navy/60 dark:text-brand-cream/60 max-w-2xl mx-auto leading-relaxed text-[16px] sm:text-[18px] lg:text-[20px]">
+                        Here's what our users have to say about Solyrix
+                    </p>
+                </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 container mx-auto px-4 h-[800px] overflow-hidden [mask-image:linear-gradient(to_bottom,transparent,white_20%,white_80%,transparent)]">
-                <VerticalColumn items={testimonials.slice(0, 3)} duration={40} />
-                <VerticalColumn items={testimonials.slice(3, 6)} duration={60} reverse />
-                <VerticalColumn items={testimonials.slice(6, 9)} duration={50} />
-            </div>
-        </section>
+                <div className="flex flex-col gap-8 container mx-auto px-4 overflow-hidden [mask-image:linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]">
+                    <HorizontalRow items={testimonials} duration={60} />
+                </div>
+            </section>
+        </div>
     );
 }
 
-const VerticalColumn = ({ items, duration, reverse = false }: { items: typeof testimonials, duration: number, reverse?: boolean }) => {
-    const columnRef = useRef<HTMLDivElement>(null);
+const HorizontalRow = ({ items, duration, reverse = false }: { items: typeof testimonials, duration: number, reverse?: boolean }) => {
+    const rowRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-        if (!columnRef.current) return;
+        if (!rowRef.current) return;
 
-        // CSS Variable Injection for this specific column instance
-        columnRef.current.style.setProperty("--animation-duration", `${duration}s`);
-        columnRef.current.style.setProperty("--animation-direction", reverse ? "reverse" : "normal");
+        // CSS Variable Injection for this specific row instance
+        rowRef.current.style.setProperty("--animation-duration", `${duration}s`);
+        rowRef.current.style.setProperty("--animation-direction", reverse ? "reverse" : "normal");
     }, [duration, reverse]);
 
     return (
         <div
-            ref={columnRef}
-            className="flex flex-col gap-6 animate-scroll-vertical group hover:[animation-play-state:paused]"
+            ref={rowRef}
+            className="flex gap-6 animate-scroll group hover:[animation-play-state:paused] w-max"
         >
             {/* Render items 4 times for infinite loop */}
             {[...items, ...items, ...items, ...items].map((item, idx) => (
-                <div key={idx} className="p-8 rounded-3xl bg-white dark:bg-[#12121A] border border-brand-tan/20 dark:border-brand-blue/15 shadow-sm hover:shadow-md dark:hover:shadow-brand-blue/5 transition-shadow">
+                <div key={idx} className="p-8 w-[350px] md:w-[450px] shrink-0 rounded-3xl bg-white dark:bg-[#12121A] border border-brand-tan/20 dark:border-brand-blue/15 transition-shadow">
                     <div className="flex items-center gap-4 mb-6">
-                        <div className="h-10 w-10 rounded-full bg-gray-100 dark:bg-white/10 overflow-hidden relative">
-                            {/* Placeholder avatar */}
-                            <Image src={item.img} alt={item.name} fill className="h-full w-full object-cover grayscale opacity-80" />
-                        </div>
                         <div>
                             <h4 className="font-semibold text-brand-navy dark:text-white text-sm">{item.name}</h4>
                             <p className="text-xs text-brand-navy/50 dark:text-brand-cream/50">{item.title}</p>
                         </div>
                     </div>
-                    <p className="text-brand-navy/80 dark:text-brand-cream/80 text-sm leading-relaxed">
+                    <p className="text-brand-navy/80 dark:text-brand-cream/80 text-sm leading-relaxed line-clamp-4">
                         &quot;{item.quote}&quot;
                     </p>
                 </div>
