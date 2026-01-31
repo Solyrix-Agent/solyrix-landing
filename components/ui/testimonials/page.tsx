@@ -22,10 +22,10 @@ export default function InfiniteTestimonials() {
                 {/* Header Section from Reference */}
                 <div className="text-center max-w-4xl mx-auto mb-20 px-6">
                     <h2 className="font-bold mb-4 text-brand-navy dark:text-white text-[28px] sm:text-[36px] lg:text-[48px]">
-                        Don't take our words for it, see for yourself
+                        Don&apos;t take our words for it, see for yourself
                     </h2>
                     <p className="text-brand-navy/60 dark:text-brand-cream/60 max-w-2xl mx-auto leading-relaxed text-[16px] sm:text-[18px] lg:text-[20px]">
-                        Here's what our users have to say about Solyrix
+                        Here&apos;s what our users have to say about Solyrix
                     </p>
                 </div>
 

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+
 
 import CTA from "@/components/ui/cta/page"
 import Features from "@/components/ui/features/page"

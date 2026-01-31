@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { AuroraBackground } from "@/components/ui/aurora-background";
 import { Button } from "../button";
-import { ArrowRightIcon, ArrowUpRight } from "lucide-react";
+import { ArrowRightIcon } from "lucide-react";
 
 export default function CTA() {
     return (
@@ -14,7 +13,7 @@ export default function CTA() {
                         </h2>
 
                         <p className="text-brand-cream/80 dark:text-brand-cream/60 max-w-xl mx-auto mb-10 font-light text-[16px] sm:text-[18px] lg:text-[20px]">
-                           See how Solyrix can cut your costs by 30-40% while boosting agent productivity.
+                            See how Solyrix can cut your costs by 30-40% while boosting agent productivity.
                         </p>
 
                         <div className="flex justify-center">

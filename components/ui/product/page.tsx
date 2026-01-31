@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, ArrowRightIcon, ArrowUpRight, Box } from "lucide-react";
+import { ArrowRight, ArrowRightIcon } from "lucide-react";
 import { Button } from "../button";
 
 interface ProductCardProps {

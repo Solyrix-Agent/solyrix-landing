@@ -3,12 +3,10 @@
 import React, { useState } from 'react';
 import {
     Check,
-    Bot,
     ArrowUp,
     ArrowLeft,
     ArrowDown,
     ArrowRight,
-    ChartSpline
 } from 'lucide-react';
 
 const featureData = [
@@ -52,7 +50,7 @@ export default function Features() {
                         '--slide-index': activeIndex,
                     } as React.CSSProperties}
                 >
-                    {featureData.map((feature, index) => (
+                    {featureData.map((feature) => (
                         <div
                             key={feature.id}
                             className="flex-[0_0_100%] transform-gpu self-start px-4 py-0 md:px-0 md:py-4 transition-transform duration-500 ease-in-out md:translate-y-[calc(var(--slide-index)*-100%)] translate-x-[calc(var(--slide-index)*-100%)] md:translate-x-0"
