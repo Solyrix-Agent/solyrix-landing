@@ -38,7 +38,7 @@ const products: ProductCardProps[] = [
 ];
 export default function ProductSection() {
     return (
-        <div className="py-16 md:py-24 bg-transparent relative z-10">
+        <div className="section-spacing-md bg-transparent relative z-10">
             <div className="container mx-auto px-4 max-w-7xl">
                 {/* Header Section - Outside the beige container */}
                 <div className="text-center max-w-3xl mx-auto mb-16">
@@ -61,17 +61,17 @@ export default function ProductSection() {
                             {products.map((product, index) => (
                                 <div
                                     key={index}
-                                    className="bg-white relative rounded-3xl w-full lg:flex-1 flex flex-col"
+                                    className="bg-white relative rounded-3xl w-full lg:flex-1 flex flex-col transition-all duration-300 hover:shadow-2xl hover:shadow-brand-blue/10 dark:hover:shadow-brand-blue/20 group cursor-pointer hover:-translate-y-2 hover:scale-[1.02]"
                                     data-name="product-card"
                                 >
                                     <div className="overflow-clip rounded-[inherit] h-full flex-grow flex flex-col">
                                         <div className="box-border content-stretch flex flex-col gap-[20px] sm:gap-[24px] lg:gap-[28px] items-start p-[20px] sm:p-[28px] lg:p-[40px] relative w-full h-full flex-grow">
                                             <div
-                                                className="aspect-[560/360] bg-[#FAF7F0] relative rounded-[12px] shrink-0 w-full overflow-hidden"
+                                                className="aspect-[560/360] bg-[#FAF7F0] relative rounded-[12px] shrink-0 w-full overflow-hidden group-hover:bg-brand-blue/5 transition-colors duration-300"
                                                 data-name="bg"
                                             >
                                                 <div className="aspect-[560/360] content-stretch flex gap-[8px] items-center justify-center overflow-clip rounded-[inherit] size-full">
-                                                    <div className="relative w-full h-full">
+                                                    <div className="relative w-full h-full group-hover:scale-105 transition-transform duration-500">
                                                         <Image
                                                             src={product.image}
                                                             alt=""
@@ -97,16 +97,18 @@ export default function ProductSection() {
                                                 </p>
                                             </div>
                                             <div className="mt-auto w-full pt-2">
-                                                <Button className="rounded-md bg-black hover:bg-black/90 text-white px-5 h-8 text-sm transition-opacity hidden sm:flex cursor-pointer border border-white/10">
+                                                <Button className="rounded-md bg-black hover:bg-black/90 text-white px-5 h-8 text-sm transition-all hidden sm:flex cursor-pointer border border-white/10 group-hover:gap-3">
                                                     {product.buttonText}
-                                                    {product.buttonIcon}
+                                                    <span className="inline-block group-hover:translate-x-1 transition-transform">
+                                                        {product.buttonIcon}
+                                                    </span>
                                                 </Button>
                                             </div>
                                         </div>
                                     </div>
                                     <div
                                         aria-hidden="true"
-                                        className="absolute border border-brand-navy/5 border-solid inset-0 pointer-events-none rounded-3xl"
+                                        className="absolute border border-brand-navy/5 group-hover:border-brand-blue/20 border-solid inset-0 pointer-events-none rounded-3xl transition-colors duration-300"
                                     ></div>
                                 </div>
                             ))}

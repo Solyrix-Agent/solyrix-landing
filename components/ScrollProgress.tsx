@@ -1,0 +1,28 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+
+export default function ScrollProgress() {
+    const [scrollProgress, setScrollProgress] = useState(0);
+
+    useEffect(() => {
+        const updateScrollProgress = () => {
+            const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrolled = window.scrollY;
+            const progress = (scrolled / scrollHeight) * 100;
+            setScrollProgress(progress);
+        };
+
+        window.addEventListener('scroll', updateScrollProgress);
+        updateScrollProgress(); // Initial calculation
+
+        return () => window.removeEventListener('scroll', updateScrollProgress);
+    }, []);
+
+    return (
+        <div
+            className="scroll-progress"
+            style={{ transform: `scaleX(${scrollProgress / 100})` }}
+        />
+    );
+}

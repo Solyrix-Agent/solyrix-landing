@@ -52,7 +52,7 @@ export default function Features() {
                             className="flex-[0_0_100%] transform-gpu self-start px-4 py-0 md:px-0 md:py-4 transition-transform duration-500 ease-in-out md:translate-y-[calc(var(--slide-index)*-100%)] translate-x-[calc(var(--slide-index)*-100%)] md:translate-x-0"
                         >
                             <div
-                                className="overflow-hidden text-foreground box-border bg-card outline-solid outline-transparent outline-offset-2 relative flex h-full w-full flex-col rounded-3xl border-[0.5px] border-border shadow-none md:flex-row"
+                                className="overflow-hidden text-foreground box-border bg-card outline-solid outline-transparent outline-offset-2 relative flex h-full w-full flex-col rounded-3xl border-[0.5px] border-border shadow-none md:flex-row transition-all duration-300 hover:shadow-xl hover:shadow-brand-blue/10 dark:hover:shadow-brand-blue/20 group"
                                 tabIndex={-1}
                             >
                                 <div
@@ -63,7 +63,7 @@ export default function Features() {
                                         bg-[size:40px_40px] 
                                         [mask-image:radial-gradient(ellipse_40%_35%_at_50%_50%,#000_70%,transparent_100%)] 
                                         pointer-events-none z-0" />
-                                    <div className="relative shadow-none rounded-none z-10" style={{ maxWidth: 'fit-content' }}>
+                                    <div className="relative shadow-none rounded-none z-10 group-hover:scale-105 transition-transform duration-500" style={{ maxWidth: 'fit-content' }}>
                                         <img
                                             src={feature.imageSrc}
                                             className="relative z-10 shadow-none transition-transform-opacity duration-300 rounded-none mx-auto w-[75%]"
@@ -102,7 +102,7 @@ export default function Features() {
                         <button
                             type="button"
                             onClick={handlePrev}
-                            className="group relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-black bg-transparent p-2 hover:opacity-80 transition-opacity"
+                            className="group relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-black bg-transparent p-2 hover:opacity-80 hover:scale-110 transition-all"
                         >
                             <ArrowUp className="hidden md:flex w-6 h-6" />
                             <ArrowLeft className="flex md:hidden w-6 h-6" />
@@ -119,7 +119,7 @@ export default function Features() {
                         <button
                             type="button"
                             onClick={handleNext}
-                            className="group relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-black bg-black text-white p-2 md:bg-transparent md:text-black hover:opacity-80 transition-opacity"
+                            className="group relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-black bg-black text-white p-2 md:bg-transparent md:text-black hover:opacity-80 hover:scale-110 transition-all"
                         >
                             <ArrowDown className="hidden text-white md:flex md:text-black w-6 h-6" />
                             <ArrowRight className="flex text-white md:hidden md:text-black w-6 h-6" />

@@ -20,14 +20,38 @@ export default function Hero() {
             Meet the Future of Autonomous Communication System.
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground/80 dark:text-brand-cream/60 max-w-2xl mb-10 leading-relaxed font-light">
-            Revolutionize banking and financial services with autonomous AI Agents that deliver unmatched precision in customer engagement.
-          </p>
+          {/* Social Proof Badges */}
+          <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6 mb-10">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/60 dark:bg-white/5 border border-brand-tan/20 dark:border-brand-blue/20 backdrop-blur-sm">
+              <div className="flex -space-x-2">
+                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-brand-blue to-brand-navy border-2 border-white dark:border-[#12121A]"></div>
+                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-brand-tan to-brand-blue border-2 border-white dark:border-[#12121A]"></div>
+                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-brand-navy to-brand-tan border-2 border-white dark:border-[#12121A]"></div>
+              </div>
+              <span className="text-sm font-medium text-brand-navy dark:text-brand-cream">10,000+ customers</span>
+            </div>
+
+            {/* <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/60 dark:bg-white/5 border border-brand-tan/20 dark:border-brand-blue/20 backdrop-blur-sm">
+              <div className="flex gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                  <svg key={i} className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" />
+                  </svg>
+                ))}
+              </div>
+              <span className="text-sm font-medium text-brand-navy dark:text-brand-cream">4.9/5</span>
+            </div> */}
+          </div>
 
           <div className="flex flex-col sm:flex-row items-center gap-4">
-            <button className="h-12 px-8 rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:opacity-90 text-white font-medium transition-all shadow-lg dark:shadow-brand-blue/20 flex items-center gap-2 cursor-pointer border border-white/10">
-              Start Free Trial <ArrowRight className="w-4 h-4" />
+            {/* Primary CTA with enhanced styling */}
+            <button className="group h-14 px-10 rounded-full bg-gradient-to-br from-gray-900 via-[#001A8F] to-black dark:from-brand-blue dark:via-brand-blue dark:to-brand-navy hover:shadow-2xl hover:shadow-brand-blue/30 dark:hover:shadow-brand-blue/40 text-white font-semibold transition-all duration-300 shadow-xl dark:shadow-brand-blue/20 flex items-center gap-2 cursor-pointer border border-white/10 hover:scale-105 relative overflow-hidden">
+              <span className="relative z-10">Start Free Trial</span>
+              <ArrowRight className="w-5 h-5 relative z-10 group-hover:translate-x-1 transition-transform" />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"></div>
             </button>
+
+            {/* Secondary CTA with NoiseBackground */}
             <div className="flex justify-center">
               <NoiseBackground
                 containerClassName="w-fit p-1 rounded-full"
@@ -37,7 +61,7 @@ export default function Hero() {
                   "rgb(255, 200, 100)",
                 ]}
               >
-                <button className="h-full w-full px-8 py-3 rounded-full bg-brand-cream dark:bg-[#12121A] text-brand-navy dark:text-white shadow-[0px_2px_0px_0px_rgba(255,255,255,0.8)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.1)] dark:shadow-[0px_2px_0px_0px_rgba(255,255,255,0.1)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.3)] transition-all duration-100 active:scale-98 cursor-pointer font-medium flex items-center gap-2">
+                <button className="h-full w-full px-8 py-3 rounded-full bg-brand-cream dark:bg-[#12121A] text-brand-navy dark:text-white shadow-[0px_2px_0px_0px_rgba(255,255,255,0.8)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.1)] dark:shadow-[0px_2px_0px_0px_rgba(255,255,255,0.1)_inset,0px_0.5px_1px_0px_rgba(0,0,0,0.3)] transition-all duration-100 active:scale-98 hover:scale-105 cursor-pointer font-medium flex items-center gap-2">
                   <Play className="w-4 h-4 fill-current" /> Watch Demo
                 </button>
               </NoiseBackground>

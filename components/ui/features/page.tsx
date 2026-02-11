@@ -29,7 +29,7 @@ const features = [
     {
         tagline: 'END-TO-END SOLUTION',
         title: 'Real-Time Monitoring',
-        description: 'Revolutionize banking and financial services with autonomous AI Agents that deliver unmatched precision in customer engagement with real-time insights.',
+        description: 'Track agent performance with live dashboards and analytics. Monitor KPIs, conversation quality, and operational efficiency in real-time.',
         icon: '/monitoring-icon.png',
     },
     {

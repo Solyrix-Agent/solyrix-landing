@@ -61,7 +61,7 @@ export default function FAQ() {
                                 <span className="text-xs font-semibold tracking-wider text-brand-navy dark:text-white uppercase">FAQ</span>
                             </div>
                             <h2 className="text-4xl md:text-5xl font-bold text-brand-navy dark:text-white leading-[1.1] tracking-tight">
-                                Everything You Need to Know About Solyrix's AI Voice Agents
+                                Everything You Need to Know About Solyrix&apos;s AI Voice Agents
                             </h2>
                         </div>
                     </div>

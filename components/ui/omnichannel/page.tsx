@@ -5,7 +5,7 @@ import { AudioWaveform, Mail, MessageCircle, MessageSquare, Phone } from "lucide
 
 export default function Omnichannel() {
   return (
-    <section className="py-32 md:py-40 bg-transparent relative overflow-hidden">
+    <section className="section-spacing-lg bg-transparent relative overflow-hidden">
       <div className="container mx-auto px-4 max-w-6xl">
         {/* Header with generous spacing */}
         <div className="text-center mb-16 md:mb-20">
