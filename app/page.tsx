@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
 import CTA from "@/components/ui/cta/page"
-import Features from "@/components/ui/features/page"
+//import Features from "@/components/ui/features/page"
+import NewFeatures from "@/components/features"
+import ProductSection from "@/components/ProductSection"
 import FAQ from "@/components/ui/faq/page"
 import Footer from "@/components/ui/footer/page"
 import Hero from "@/components/ui/hero/page"
@@ -28,8 +30,10 @@ export default function Home() {
       <Navbar />
       <Hero />
       <TrustedBy />
-      <Features />
+      <NewFeatures />
+      {/* <Features /> */}
 
+      <ProductSection />
       <Omnichannel />
       <Solution />
       {/* <DebtCollectionDashboard /> */}
