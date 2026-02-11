@@ -3,11 +3,11 @@ import { ArrowRight, Play } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative bg-transparent pt-24 pb-32 overflow-hidden hero-glow">
+    <section className="relative bg-transparent pt-24 pb-16 overflow-hidden hero-glow">
       {/* Background Pattern Removed for DotGrid */}
 
       <div className="max-w-screen-xl mx-auto px-6 relative z-10">
-        <div className="flex flex-col items-center text-center mb-20">
+        <div className="flex flex-col items-center text-center mb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-tan/10 dark:bg-brand-blue/10 border border-brand-tan/20 dark:border-brand-blue/30 text-brand-navy dark:text-brand-cream text-xs font-medium mb-8">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-blue opacity-75"></span>
@@ -70,20 +70,20 @@ export default function Hero() {
         </div>
 
         {/* Dashboard Preview / Bento Grid */}
-        <div className="relative rounded-xl border border-brand-tan/20 dark:border-brand-blue/20 bg-brand-cream/50 dark:bg-[#12121A]/50 p-2 shadow-2xl shadow-brand-navy/10 dark:shadow-brand-blue/5 backdrop-blur-sm">
-          {/* Mock Browser/Dashboard Window */}
-          <div className="rounded-lg bg-brand-cream dark:bg-[#0A0A0F] border border-brand-tan/10 dark:border-brand-blue/10 overflow-hidden relative aspect-[16/9] md:aspect-[21/9]">
+        {/* <div className="relative rounded-xl border border-brand-tan/20 dark:border-brand-blue/20 bg-brand-cream/50 dark:bg-[#12121A]/50 p-2 shadow-2xl shadow-brand-navy/10 dark:shadow-brand-blue/5 backdrop-blur-sm"> */}
+        {/* Mock Browser/Dashboard Window */}
+        {/* <div className="rounded-lg bg-brand-cream dark:bg-[#0A0A0F] border border-brand-tan/10 dark:border-brand-blue/10 overflow-hidden relative aspect-[16/9] md:aspect-[21/9]"> */}
 
-            {/* Sidebar */}
-            <div className="absolute left-0 top-0 bottom-0 w-64 bg-brand-navy dark:bg-[#0A0A0F] hidden lg:flex flex-col p-6 z-10 border-r border-brand-tan/10 dark:border-brand-blue/10">
+        {/* Sidebar */}
+        {/* <div className="absolute left-0 top-0 bottom-0 w-64 bg-brand-navy dark:bg-[#0A0A0F] hidden lg:flex flex-col p-6 z-10 border-r border-brand-tan/10 dark:border-brand-blue/10">
               <div className="flex items-center gap-3 mb-10">
                 <div className="w-8 h-8 rounded bg-brand-blue flex items-center justify-center shadow-lg shadow-brand-blue/20">
                   <span className="text-white font-bold">S</span>
                 </div>
                 <span className="text-brand-cream font-semibold tracking-tight text-lg">Solyrix</span>
-              </div>
-              {/* Sidebar items */}
-              <div className="space-y-1">
+              </div> */}
+        {/* Sidebar items */}
+        {/* <div className="space-y-1">
                 {['Dashboard', 'Campaigns', 'Live Analytics', 'Team Settings'].map((item, i) => (
                   <div key={item} className={`px-4 py-2.5 rounded-lg text-sm font-medium cursor-pointer transition-colors ${i === 0 ? 'bg-white/10 text-white' : 'text-white/60 hover:text-white hover:bg-white/5'}`}>
                     {item}
@@ -100,11 +100,11 @@ export default function Hero() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
 
-            {/* Main Content Area */}
-            <div className="absolute inset-0 lg:left-64 bg-brand-cream/40 dark:bg-[#0A0A0F]/40 p-6 md:p-8 overflow-hidden">
-              {/* Header */}
+        {/* Main Content Area */}
+        {/* <div className="absolute inset-0 lg:left-64 bg-brand-cream/40 dark:bg-[#0A0A0F]/40 p-6 md:p-8 overflow-hidden">
+              
               <div className="flex justify-between items-center mb-8">
                 <div className="space-y-1">
                   <h3 className="text-2xl font-semibold text-brand-navy dark:text-white tracking-tight">Campaign Performance</h3>
@@ -117,7 +117,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              {/* Bento Grid Stats */}
+              
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                 {[
                   { label: 'Total Interactions', value: '24,500', change: '+12.5%', color: 'text-brand-blue', bg: 'bg-brand-blue/5 dark:bg-brand-blue/10' },
@@ -134,7 +134,7 @@ export default function Hero() {
                 ))}
               </div>
 
-              {/* Chart Area Mock */}
+             
               <div className="rounded-xl border border-brand-tan/15 dark:border-brand-blue/15 bg-white/60 dark:bg-[#12121A]/60 p-6 shadow-sm backdrop-blur-md h-64 relative overflow-hidden flex flex-col">
                 <div className="flex justify-between items-center mb-6">
                   <h4 className="font-semibold text-brand-navy dark:text-white">Interaction Volume</h4>
@@ -148,9 +148,9 @@ export default function Hero() {
                   ))}
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
+            </div> */}
+        {/* </div> */}
+        {/* </div> */}
       </div>
     </section>
   );
