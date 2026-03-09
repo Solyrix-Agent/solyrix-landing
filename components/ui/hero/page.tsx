@@ -12,7 +12,7 @@ export default function Hero() {
           <div className="p-20 flex flex-col items-center text-center relative z-10 w-full h-full justify-center">
 
             <h1 className="text-4xl md:text-7xl font-bold bg-clip-text text-white/90 mb-8 max-w-screen text-center">
-              Meet the Future of Autonomous Communication System.
+              Meet the Future of Autonomous Communication Systemm.
             </h1>
 
             <p className="text-lg md:text-xl text-white/80 max-w-2xl mb-10 leading-relaxed font-light">
